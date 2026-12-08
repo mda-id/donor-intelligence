@@ -1,5 +1,5 @@
 import { NavLink, Outlet } from 'react-router-dom';
-import { BarChart3, Megaphone, RefreshCcw, Users, Brain, Settings, LayoutDashboard } from 'lucide-react';
+import { BarChart3, Megaphone, RefreshCcw, Users, Brain, Settings, LayoutDashboard, PieChart, Database, ShieldCheck } from 'lucide-react';
 import { useData } from '../data/DataProvider';
 import { idDate } from '../lib/format';
 
@@ -8,6 +8,9 @@ const NAV = [
   { to: '/siklus', label: 'Zakat & Infak', icon: RefreshCcw },
   { to: '/campaign', label: 'Campaign', icon: Megaphone },
   { to: '/donatur', label: 'Donatur 360', icon: Users },
+  { to: '/segmen', label: 'Segmen', icon: PieChart },
+  { to: '/sumber-data', label: 'Sumber Data', icon: Database },
+  { to: '/kepatuhan', label: 'Kepatuhan', icon: ShieldCheck },
   { to: '/model', label: 'Model', icon: Brain },
   { to: '/pengaturan', label: 'Pengaturan', icon: Settings },
 ];
@@ -15,7 +18,20 @@ const NAV = [
 export default function Layout() {
   const { bundle, sourceName } = useData();
   return (
-    <div className="flex h-full">
+    <div className="flex h-full flex-col md:flex-row">
+      <header className="shrink-0 border-b border-line bg-white md:hidden">
+        <div className="flex items-center gap-2 px-4 pt-3">
+          <img src={`${import.meta.env.BASE_URL}app-icon.webp`} alt="" className="h-7 w-7 rounded-lg" />
+          <span className="text-[13px] font-bold">Rumah Zakat · Donor Intelligence</span>
+        </div>
+        <nav className="flex gap-1 overflow-x-auto px-3 py-2">
+          {NAV.map(n => (
+            <NavLink key={n.to} to={n.to} end={n.to === '/'} className={({ isActive }) => `flex shrink-0 items-center gap-1.5 rounded-lg px-3 py-1.5 text-[13px] font-medium ${isActive ? 'bg-brand-50 text-brand-600' : 'text-slate-600'}`}>
+              <n.icon size={15} />{n.label}
+            </NavLink>
+          ))}
+        </nav>
+      </header>
       <aside className="hidden w-60 shrink-0 flex-col border-r border-line bg-white p-4 md:flex">
         <div className="mb-6 flex items-center gap-2.5 px-2">
           <img src={`${import.meta.env.BASE_URL}app-icon.webp`} alt="" className="h-9 w-9 rounded-xl" />
@@ -33,7 +49,7 @@ export default function Layout() {
           {sourceName}<br />Per {idDate(bundle.meta.asOf)}
         </div>
       </aside>
-      <main className="min-w-0 flex-1 overflow-y-auto">
+      <main className="min-h-0 min-w-0 flex-1 overflow-y-auto">
         <div className="mx-auto max-w-[1280px] p-4 md:p-8"><Outlet /></div>
       </main>
     </div>
