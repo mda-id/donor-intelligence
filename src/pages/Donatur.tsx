@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { useData } from '../data/DataProvider';
-import { Card, Chip, Kpi, PageHeader, ScoreBar, Td, Th } from '../components/ui';
+import { Card, Chip, Kpi, PageHeader, Pager, ScoreBar, Td, Th, usePaged } from '../components/ui';
 import { BarChart } from '../components/charts';
 import { FUNDS } from '../data/types';
 import { STATUS_LABEL } from '../lib/cycle';
@@ -12,7 +12,8 @@ export default function Donatur() {
   const { bundle, cycles } = useData();
   const nav = useNavigate();
   const [q, setQ] = useState('');
-  const list = useMemo(() => bundle.donors.filter(d => !q || d.nama.toLowerCase().includes(q.toLowerCase()) || d.id.toLowerCase().includes(q.toLowerCase())).slice(0, 50), [bundle, q]);
+  const list = useMemo(() => bundle.donors.filter(d => !q || d.nama.toLowerCase().includes(q.toLowerCase()) || d.id.toLowerCase().includes(q.toLowerCase())), [bundle, q]);
+  const [pg, setPage] = usePaged(list, q);
   const d = id ? bundle.donors.find(x => x.id === id) : undefined;
 
   if (!d) return (
@@ -20,7 +21,7 @@ export default function Donatur() {
       <PageHeader crumb="Donatur" title="Donatur 360" subtitle="Cari donatur untuk melihat profil, siklus, dan skor probabilitas." />
       <input value={q} onChange={e => setQ(e.target.value)} placeholder="Cari nama atau ID…" className="mb-4 w-full max-w-sm rounded-xl border border-line bg-white px-4 py-2.5 text-sm" />
       <Card pad={false}><div className="overflow-x-auto"><table className="w-full text-[13px]"><thead><tr><Th>ID</Th><Th>Nama</Th><Th>Kota</Th><Th>Segmen</Th><Th>Total donasi</Th></tr></thead>
-        <tbody>{list.map(x => <tr key={x.id} className="cursor-pointer hover:bg-slate-50" onClick={() => nav(`/donatur/${x.id}`)}><Td>{x.id}</Td><Td className="font-semibold">{x.nama}</Td><Td>{x.kota}</Td><Td><Chip tone="orange">{x.seg}</Chip></Td><Td className="num">{rupiah(x.total)}</Td></tr>)}</tbody></table></div></Card>
+        <tbody>{pg.items.map(x => <tr key={x.id} className="cursor-pointer hover:bg-slate-50" onClick={() => nav(`/donatur/${x.id}`)}><Td>{x.id}</Td><Td className="font-semibold">{x.nama}</Td><Td>{x.kota}</Td><Td><Chip tone="orange">{x.seg}</Chip></Td><Td className="num">{rupiah(x.total)}</Td></tr>)}</tbody></table></div><Pager paged={pg} onPage={setPage} /></Card>
     </>
   );
   const c = cycles.get(d.id);
