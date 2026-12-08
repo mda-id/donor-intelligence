@@ -19,7 +19,7 @@ export default function Siklus() {
   const byId = useMemo(() => new Map(bundle.donors.map(d => [d.id, d])), [bundle]);
   const rows = useMemo(() => [...cycles.entries()].filter(([, c]) => filter === 'all' || c.status === filter)
     .sort((a, b) => ORDER.indexOf(a[1].status) - ORDER.indexOf(b[1].status) || a[1].daysOver - b[1].daysOver), [cycles, filter]);
-  const [pg, setPage] = usePaged(rows, filter);
+  const [pg, pc] = usePaged(rows, filter);
   return (
     <>
       <PageHeader crumb="Otomasi" title="Zakat & Infak" subtitle="Pengingat hanya dikirim setelah donatur melewati siklusnya sendiri. Sebelum itu: tidak ada notifikasi." />
@@ -46,7 +46,7 @@ export default function Siklus() {
               <Td><Chip tone={paused && c.status === 'terlewat' ? 'amber' : TONE[c.status]}>{paused && c.status === 'terlewat' ? 'Terlewat · ditahan' : STATUS_LABEL[c.status]}</Chip></Td><Td className="text-slate-600">{effectiveAction(c, paused)}</Td>
             </tr>))}</tbody>
         </table></div>
-        <Pager paged={pg} onPage={setPage} />
+        <Pager paged={pg} {...pc} />
       </Card>
     </>
   );

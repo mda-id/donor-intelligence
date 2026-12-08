@@ -1,4 +1,7 @@
-export const PAGE_SIZE = 50;
+export const PAGE_SIZES = [10, 20, 30, 40, 50] as const;
+export const PAGE_SIZE = 10;
+/** Ukuran yang tidak valid dikembalikan ke default. */
+export const normalizeSize = (n: unknown): number => (PAGE_SIZES as readonly number[]).includes(Number(n)) ? Number(n) : PAGE_SIZE;
 export interface Paged<T> { items: T[]; page: number; pages: number; from: number; to: number; total: number }
 /** Potong daftar menjadi halaman (1-based); halaman di luar rentang dijepit. */
 export function paginate<T>(all: T[], page: number, size = PAGE_SIZE): Paged<T> {
