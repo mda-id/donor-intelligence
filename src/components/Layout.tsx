@@ -1,5 +1,5 @@
 import { NavLink, Outlet } from 'react-router-dom';
-import { BarChart3, Megaphone, RefreshCcw, Users, Brain, Settings, LayoutDashboard, PieChart, Database, ShieldCheck } from 'lucide-react';
+import { BarChart3, Megaphone, RefreshCcw, Users, Brain, Settings, LayoutDashboard, PieChart, Database, ShieldCheck, PauseCircle } from 'lucide-react';
 import { useData } from '../data/DataProvider';
 import { idDate } from '../lib/format';
 
@@ -10,13 +10,14 @@ const NAV = [
   { to: '/donatur', label: 'Donatur 360', icon: Users },
   { to: '/segmen', label: 'Segmen', icon: PieChart },
   { to: '/sumber-data', label: 'Sumber Data', icon: Database },
-  { to: '/kepatuhan', label: 'Kepatuhan', icon: ShieldCheck },
+  { to: '/kepatuhan', label: 'Kepatuhan', icon: ShieldCheck, PauseCircle },
   { to: '/model', label: 'Model', icon: Brain },
   { to: '/pengaturan', label: 'Pengaturan', icon: Settings },
 ];
 
 export default function Layout() {
-  const { bundle, sourceName } = useData();
+  const { bundle, sourceName, automation } = useData();
+  const paused = [automation.siklusPaused && 'Zakat & Infak', automation.campaignPaused && 'Campaign'].filter(Boolean).join(' dan ');
   return (
     <div className="flex h-full flex-col md:flex-row">
       <header className="shrink-0 border-b border-line bg-white md:hidden">
@@ -50,7 +51,10 @@ export default function Layout() {
         </div>
       </aside>
       <main className="min-h-0 min-w-0 flex-1 overflow-y-auto">
-        <div className="mx-auto max-w-[1280px] p-4 md:p-8"><Outlet /></div>
+        <div className="mx-auto max-w-[1280px] p-4 md:p-8">
+          {paused && <div role="alert" className="mb-5 flex items-center gap-2 rounded-xl border border-red-200 bg-red-50 px-4 py-2.5 text-[13px] font-medium text-red-700"><PauseCircle size={16} />Pengiriman {paused} sedang DIJEDA{automation.reason ? ` — ${automation.reason}` : ''}.</div>}
+          <Outlet />
+        </div>
       </main>
     </div>
   );

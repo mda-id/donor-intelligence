@@ -3,12 +3,13 @@ import { Link } from 'react-router-dom';
 import { useData } from '../data/DataProvider';
 import { Button, Card, Chip, Kpi, Note, PageHeader, ScoreBar, Tabs, Td, Th } from '../components/ui';
 import { BarChart, Funnel } from '../components/charts';
+import { setPause } from '../lib/automation';
 import { generateAudience } from '../lib/audience';
 import { FUNDS, type Fund } from '../data/types';
 import { idDateShort, num, pct, rupiah, rupiahShort } from '../lib/format';
 
 export default function Campaign() {
-  const { bundle, cycles } = useData();
+  const { bundle, cycles, automation, setAutomation } = useData();
   const [tab, setTab] = useState<'daftar' | 'baru'>('daftar');
   const [fund, setFund] = useState<Fund>('Zakat Maal');
   const [threshold, setThreshold] = useState(70);
@@ -46,6 +47,7 @@ export default function Campaign() {
               <label className="block"><span className="mb-1 block text-slate-500">Lewati yang berdonasi &lt; {recent} hari</span><input type="range" min={0} max={90} value={recent} onChange={e => setRecent(+e.target.value)} className="w-full accent-brand-500" /></label>
               <label className="block"><span className="mb-1 block text-slate-500">Jeda antar pesan ≥ {gap} hari</span><input type="range" min={0} max={30} value={gap} onChange={e => setGap(+e.target.value)} className="w-full accent-brand-500" /></label>
               <Button disabled className="w-full">Jadwalkan pengiriman (belum terhubung)</Button>
+              <Button variant="ghost" className="w-full" onClick={() => setAutomation(setPause(automation, 'campaignPaused', !automation.campaignPaused, 'Campaign dijeda'))}>{automation.campaignPaused ? 'Lanjutkan pengiriman campaign' : 'Jeda semua pengiriman campaign'}</Button>
             </div>
           </Card>
           <div className="space-y-4 lg:col-span-2">

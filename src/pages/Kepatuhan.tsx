@@ -6,11 +6,13 @@ import { num, pct } from '../lib/format';
 export default function Kepatuhan() {
   const { bundle } = useData();
   const n = bundle.donors.length;
+  const { automation } = useData();
   const s = complianceStats(bundle.donors, bundle.meta.asOf, 7);
   const RULES = [
     { t: 'Consent wajib', d: 'Hanya donatur dengan izin dan kontak valid yang menerima pesan.', v: `${num(s.optOut)} opt-out dikecualikan` },
     { t: 'Maksimal 1 pesan / 7 hari', d: 'Campaign dan pengingat siklus berbagi satu batas frekuensi.', v: `${num(s.recentMsg)} donatur sedang dalam jeda` },
     { t: `Jam kirim ${String(SEND_WINDOW.from).padStart(2, '0')}.00–${SEND_WINDOW.to}.00`, d: 'Pesan dijadwalkan ulang ke dalam jam kirim, meski jam favorit donatur di luar rentang.', v: `${num(s.outsideWindow)} donatur jam favoritnya di luar rentang` },
+    { t: 'Saklar jeda pengiriman', d: 'Menghentikan seluruh pengiriman otomatis sementara (mis. saat model diperbaiki).', v: automation.siklusPaused || automation.campaignPaused ? 'Sedang dijeda' : 'Tidak dijeda' },
     { t: 'Jejak audit', d: 'Setiap pengiriman mencatat siapa, kapan, aturan, dan skor.', v: 'Aktif saat terhubung ke data nyata' },
     { t: 'Berhenti berlangganan', d: 'Balasan berhenti langsung menandai opt-out dan menghentikan seri pengingat.', v: 'Aktif saat terhubung ke WhatsApp/Email' },
   ];
