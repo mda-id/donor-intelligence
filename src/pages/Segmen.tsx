@@ -12,7 +12,7 @@ export default function Segmen() {
   const stats = segmentStats(bundle.donors, SEGMENTS);
   const [sel, setSel] = useState<Segment>('Rutin');
   const members = bundle.donors.filter(d => d.seg === sel).sort((a, b) => b.total - a.total);
-  const [pg, setPage] = usePaged(members, sel);
+  const [pg, pc] = usePaged(members, sel);
   const top = [...stats].sort((a, b) => b.total - a.total)[0];
   return (
     <>
@@ -36,7 +36,7 @@ export default function Segmen() {
         <p className="mb-3 rounded-lg bg-slate-50 p-3 text-[13px]"><b>Tindakan disarankan:</b> {SEGMENT_INFO[sel].aksi}</p>
         <div className="overflow-x-auto"><table className="w-full text-[13px]"><thead><tr><Th>Donatur</Th><Th>Kota</Th><Th>Total donasi</Th><Th>Transaksi</Th></tr></thead>
           <tbody>{pg.items.map(d => <tr key={d.id}><Td><Link className="font-semibold text-brand-600" to={`/donatur/${d.id}`}>{d.nama}</Link></Td><Td>{d.kota}</Td><Td className="num">{rupiah(d.total)}</Td><Td className="num">{d.trx}</Td></tr>)}</tbody></table></div>
-        <div className="-mx-5 -mb-5 mt-3"><Pager paged={pg} onPage={setPage} /></div>
+        <div className="-mx-5 -mb-5 mt-3"><Pager paged={pg} {...pc} /></div>
       </Card>
     </>
   );

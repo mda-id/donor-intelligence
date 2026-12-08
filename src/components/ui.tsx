@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react';
-import { paginate, type Paged } from '../lib/paging';
+import { normalizeSize, paginate, PAGE_SIZE, PAGE_SIZES, type Paged } from '../lib/paging';
 
 export type Tone = 'green' | 'orange' | 'blue' | 'amber' | 'red' | 'slate';
 const TONES: Record<Tone, string> = {
@@ -76,19 +76,32 @@ export const Switch = ({ on, onChange }: { on: boolean; onChange: (v: boolean) =
 );
 
 
-/** Status halaman; kembali ke halaman 1 saat `resetKey` berubah (mis. filter atau pencarian). */
-export function usePaged<T>(all: T[], resetKey: unknown, size = 50): [Paged<T>, (p: number) => void] {
+const SIZE_KEY = 'rz-di:page-size';
+const loadSize = () => { try { return normalizeSize(localStorage.getItem(SIZE_KEY)); } catch { return PAGE_SIZE; } };
+export interface PagerControls { onPage: (p: number) => void; size: number; onSize: (n: number) => void }
+
+/** Status halaman; kembali ke halaman 1 saat `resetKey` berubah. Jumlah baris per halaman (10–50) diingat di peramban. */
+export function usePaged<T>(all: T[], resetKey: unknown): [Paged<T>, PagerControls] {
   const [page, setPage] = useState(1);
+  const [size, setSizeState] = useState(loadSize);
   useEffect(() => setPage(1), [resetKey]);
-  return [paginate(all, page, size), setPage];
+  const onSize = (n: number) => { const v = normalizeSize(n); setSizeState(v); setPage(1); try { localStorage.setItem(SIZE_KEY, String(v)); } catch { /* abaikan */ } };
+  return [paginate(all, page, size), { onPage: setPage, size, onSize }];
 }
 
-export const Pager = ({ paged, onPage }: { paged: Paged<unknown>; onPage: (p: number) => void }) => {
+export const Pager = ({ paged, onPage, size, onSize }: { paged: Paged<unknown> } & PagerControls) => {
   if (paged.total === 0) return null;
   const btn = 'rounded-lg border border-line bg-white px-3 py-1.5 text-[13px] font-semibold hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40';
   return (
     <nav aria-label="Halaman" className="flex flex-wrap items-center justify-between gap-2 border-t border-line px-4 py-3 text-[13px] text-slate-600">
-      <span className="num">Menampilkan {paged.from.toLocaleString('id-ID')}–{paged.to.toLocaleString('id-ID')} dari {paged.total.toLocaleString('id-ID')}</span>
+      <div className="flex flex-wrap items-center gap-3">
+        <label className="flex items-center gap-1.5">Tampilkan
+          <select aria-label="Baris per halaman" value={size} onChange={e => onSize(+e.target.value)} className="rounded-lg border border-line bg-white px-2 py-1 text-[13px] font-semibold">
+            {PAGE_SIZES.map(n => <option key={n} value={n}>{n}</option>)}
+          </select>baris
+        </label>
+        <span className="num">{paged.from.toLocaleString('id-ID')}–{paged.to.toLocaleString('id-ID')} dari {paged.total.toLocaleString('id-ID')}</span>
+      </div>
       <div className="flex items-center gap-2">
         <button className={btn} disabled={paged.page <= 1} onClick={() => onPage(paged.page - 1)}>‹ Sebelumnya</button>
         <span className="num px-1">Hal. {paged.page} / {paged.pages}</span>

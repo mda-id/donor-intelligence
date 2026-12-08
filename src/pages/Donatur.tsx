@@ -13,7 +13,7 @@ export default function Donatur() {
   const nav = useNavigate();
   const [q, setQ] = useState('');
   const list = useMemo(() => bundle.donors.filter(d => !q || d.nama.toLowerCase().includes(q.toLowerCase()) || d.id.toLowerCase().includes(q.toLowerCase())), [bundle, q]);
-  const [pg, setPage] = usePaged(list, q);
+  const [pg, pc] = usePaged(list, q);
   const d = id ? bundle.donors.find(x => x.id === id) : undefined;
 
   if (!d) return (
@@ -21,7 +21,7 @@ export default function Donatur() {
       <PageHeader crumb="Donatur" title="Donatur 360" subtitle="Cari donatur untuk melihat profil, siklus, dan skor probabilitas." />
       <input value={q} onChange={e => setQ(e.target.value)} placeholder="Cari nama atau ID…" className="mb-4 w-full max-w-sm rounded-xl border border-line bg-white px-4 py-2.5 text-sm" />
       <Card pad={false}><div className="overflow-x-auto"><table className="w-full text-[13px]"><thead><tr><Th>ID</Th><Th>Nama</Th><Th>Kota</Th><Th>Segmen</Th><Th>Total donasi</Th></tr></thead>
-        <tbody>{pg.items.map(x => <tr key={x.id} className="cursor-pointer hover:bg-slate-50" onClick={() => nav(`/donatur/${x.id}`)}><Td>{x.id}</Td><Td className="font-semibold">{x.nama}</Td><Td>{x.kota}</Td><Td><Chip tone="orange">{x.seg}</Chip></Td><Td className="num">{rupiah(x.total)}</Td></tr>)}</tbody></table></div><Pager paged={pg} onPage={setPage} /></Card>
+        <tbody>{pg.items.map(x => <tr key={x.id} className="cursor-pointer hover:bg-slate-50" onClick={() => nav(`/donatur/${x.id}`)}><Td>{x.id}</Td><Td className="font-semibold">{x.nama}</Td><Td>{x.kota}</Td><Td><Chip tone="orange">{x.seg}</Chip></Td><Td className="num">{rupiah(x.total)}</Td></tr>)}</tbody></table></div><Pager paged={pg} {...pc} /></Card>
     </>
   );
   const c = cycles.get(d.id);
