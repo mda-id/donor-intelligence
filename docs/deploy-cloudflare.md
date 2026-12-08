@@ -16,10 +16,10 @@ Kode ada di branch `claude/gifted-gates-91feg3`. Buka Pull Request ke `main`, la
 
 ## 4. Jalankan deploy
 **Actions → Deploy ke Cloudflare → Run workflow** (branch `main`). Setelah selesai, link muncul di log langkah *Deploy*:
-`https://rz-donor-intelligence.<subdomain-akun>.workers.dev`
+`https://donor-intelligence.<subdomain-akun>.workers.dev`
 
 ## 5. Domain sendiri (opsional)
-Cloudflare → Workers & Pages → rz-donor-intelligence → Settings → Domains & Routes → Add (mis. `donor.rumahzakat.org`).
+Cloudflare → Workers & Pages → donor-intelligence → Settings → Domains & Routes → Add (mis. `donor.rumahzakat.org`).
 
 ## 6. Batasi akses (disarankan)
 Link awalnya publik (data dummy). Batasi dengan **Cloudflare Zero Trust → Access → Applications → Add → Self-hosted**, kebijakan: email berakhiran `@rumahzakat.org`. Wajib sebelum data nyata dihubungkan.
