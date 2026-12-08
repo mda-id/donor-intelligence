@@ -1,0 +1,1100 @@
+donor_id,pola_hari_dalam_bulan,donasi_infak_terakhir,jatuh_tempo,berdonasi_siklus_ini,hari_terlewat,keteraturan,status_siklus,pesan_berikutnya
+D-00004,6,2026-08-06,,0,,0.705,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00005,7,2026-11-09,2026-12-07,1,,0.778,Belum jatuh tempo,Tidak ada notifikasi
+D-00006,21,2026-08-17,,0,,0.735,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00007,3,2026-11-05,2026-12-03,1,,0.756,Belum jatuh tempo,Tidak ada notifikasi
+D-00008,4,2026-07-04,,0,,0.729,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00009,14,2026-11-15,2026-12-14,1,,0.766,Belum jatuh tempo,Tidak ada notifikasi
+D-00014,4,2026-09-06,,0,,0.653,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00016,23,2026-11-23,2026-12-23,1,,0.886,Belum jatuh tempo,Tidak ada notifikasi
+D-00025,20,2026-11-19,2026-12-20,1,,0.817,Belum jatuh tempo,Tidak ada notifikasi
+D-00037,5,2026-11-06,2026-12-05,1,,0.79,Belum jatuh tempo,Tidak ada notifikasi
+D-00038,4,2026-11-04,2026-12-04,1,,0.666,Belum jatuh tempo,Tidak ada notifikasi
+D-00039,27,2026-11-27,2026-12-27,1,,0.646,Belum jatuh tempo,Tidak ada notifikasi
+D-00040,28,2026-10-27,2026-11-28,0,0.0,0.698,Belum jatuh tempo,Tidak ada notifikasi
+D-00050,9,2026-11-10,2026-12-09,1,,0.767,Belum jatuh tempo,Tidak ada notifikasi
+D-00051,21,2026-07-22,,0,,0.745,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00052,11,2026-07-14,,0,,0.787,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00053,23,2026-11-22,2026-12-23,1,,0.787,Belum jatuh tempo,Tidak ada notifikasi
+D-00054,23,2026-06-23,,0,,0.864,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00055,5,2026-11-06,2026-12-05,1,,0.764,Belum jatuh tempo,Tidak ada notifikasi
+D-00056,25,2026-11-27,2026-12-25,1,,0.871,Belum jatuh tempo,Tidak ada notifikasi
+D-00060,4,2026-11-03,2026-12-04,1,,0.719,Belum jatuh tempo,Tidak ada notifikasi
+D-00063,13,2026-09-15,,0,,0.627,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00067,20,2026-06-22,,0,,0.75,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00068,22,2026-08-24,,0,,0.799,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00070,27,2026-11-27,2026-12-27,1,,0.862,Belum jatuh tempo,Tidak ada notifikasi
+D-00079,8,2026-07-08,,0,,0.823,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00080,4,2026-11-04,2026-12-04,1,,0.772,Belum jatuh tempo,Tidak ada notifikasi
+D-00081,21,2026-11-21,2026-12-21,1,,0.942,Belum jatuh tempo,Tidak ada notifikasi
+D-00082,20,2026-07-19,,0,,0.797,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00083,12,2026-10-12,2026-11-12,0,15.0,0.781,Terlewat · pengingat berjalan,Pengingat 3 pada 03 Dec
+D-00088,4,2026-11-05,2026-12-04,1,,0.941,Belum jatuh tempo,Tidak ada notifikasi
+D-00089,18,2026-08-17,,0,,0.948,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00091,10,2026-11-10,2026-12-10,1,,0.585,Di luar otomasi,"Keteraturan < 0,6"
+D-00093,24,2026-11-26,2026-12-24,1,,0.784,Belum jatuh tempo,Tidak ada notifikasi
+D-00095,6,2026-07-11,,0,,0.705,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00097,1,2026-11-03,2026-12-01,1,,0.7,Belum jatuh tempo,Tidak ada notifikasi
+D-00104,13,2026-11-14,2026-12-13,1,,0.742,Belum jatuh tempo,Tidak ada notifikasi
+D-00113,10,2026-07-10,,0,,0.637,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00114,15,2026-11-14,2026-12-15,1,,0.788,Belum jatuh tempo,Tidak ada notifikasi
+D-00115,11,2026-11-13,2026-12-11,1,,0.861,Belum jatuh tempo,Tidak ada notifikasi
+D-00117,5,2026-07-05,,0,,0.729,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00122,23,2026-09-26,,0,,0.649,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00124,19,2026-11-20,2026-12-19,1,,0.681,Belum jatuh tempo,Tidak ada notifikasi
+D-00128,19,2026-11-25,2026-12-19,1,,0.919,Belum jatuh tempo,Tidak ada notifikasi
+D-00134,5,2026-07-07,,0,,0.709,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00136,28,2026-10-28,2026-11-28,0,0.0,0.69,Belum jatuh tempo,Tidak ada notifikasi
+D-00137,16,2026-11-15,2026-12-16,1,,0.946,Belum jatuh tempo,Tidak ada notifikasi
+D-00140,6,2026-11-08,2026-12-06,1,,0.798,Belum jatuh tempo,Tidak ada notifikasi
+D-00150,11,2026-07-13,,0,,0.76,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00152,22,2026-07-23,,0,,0.773,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00153,26,2026-10-26,2026-11-26,0,1.0,0.733,Masa toleransi,Pengingat 1 pada 29 Nov
+D-00155,15,2026-11-16,2026-12-15,1,,0.718,Belum jatuh tempo,Tidak ada notifikasi
+D-00156,24,2026-11-26,2026-12-24,1,,0.723,Belum jatuh tempo,Tidak ada notifikasi
+D-00157,27,2026-10-26,2026-11-27,0,0.0,0.785,Masa toleransi,Pengingat 1 pada 30 Nov
+D-00159,25,2026-07-25,,0,,0.823,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00161,9,2026-11-10,2026-12-09,1,,0.673,Belum jatuh tempo,Tidak ada notifikasi
+D-00163,1,2026-11-01,2026-12-01,1,,0.835,Belum jatuh tempo,Tidak ada notifikasi
+D-00165,28,2026-07-28,,0,,0.713,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00166,8,2026-11-10,2026-12-08,1,,0.816,Belum jatuh tempo,Tidak ada notifikasi
+D-00168,13,2026-09-26,,0,,0.834,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00170,26,2026-08-26,,0,,0.811,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00172,9,2026-11-11,2026-12-09,1,,0.606,Belum jatuh tempo,Tidak ada notifikasi
+D-00173,10,2026-08-09,,0,,0.765,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00178,16,2026-11-16,2026-12-16,1,,0.811,Belum jatuh tempo,Tidak ada notifikasi
+D-00179,1,2026-11-01,2026-12-01,1,,0.736,Belum jatuh tempo,Tidak ada notifikasi
+D-00180,11,2026-11-13,2026-12-11,1,,0.812,Belum jatuh tempo,Tidak ada notifikasi
+D-00181,25,2026-11-24,2026-12-25,1,,0.575,Di luar otomasi,"Keteraturan < 0,6"
+D-00184,27,2026-10-27,2026-11-27,0,0.0,0.787,Masa toleransi,Pengingat 1 pada 30 Nov
+D-00186,5,2026-11-07,2026-12-05,1,,0.837,Belum jatuh tempo,Tidak ada notifikasi
+D-00195,24,2026-08-25,,0,,0.761,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00196,11,2026-11-12,2026-12-11,1,,0.734,Belum jatuh tempo,Tidak ada notifikasi
+D-00197,21,2026-05-21,,0,,0.774,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00204,3,2026-07-04,,0,,0.868,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00214,27,2026-08-26,,0,,0.707,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00215,24,2026-11-24,2026-12-24,1,,0.937,Belum jatuh tempo,Tidak ada notifikasi
+D-00218,15,2026-11-14,2026-12-15,1,,0.71,Belum jatuh tempo,Tidak ada notifikasi
+D-00220,10,2026-11-09,2026-12-10,1,,0.682,Belum jatuh tempo,Tidak ada notifikasi
+D-00222,27,2026-10-26,2026-11-27,0,0.0,0.799,Masa toleransi,Pengingat 1 pada 30 Nov
+D-00223,2,2026-11-04,2026-12-02,1,,0.774,Belum jatuh tempo,Tidak ada notifikasi
+D-00224,18,2026-11-19,2026-12-18,1,,0.795,Belum jatuh tempo,Tidak ada notifikasi
+D-00226,26,2026-11-27,2026-12-26,1,,0.844,Belum jatuh tempo,Tidak ada notifikasi
+D-00228,14,2026-09-26,,0,,0.805,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00229,4,2026-08-03,,0,,0.788,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00231,20,2026-11-19,2026-12-20,1,,0.746,Belum jatuh tempo,Tidak ada notifikasi
+D-00235,14,2026-11-14,2026-12-14,1,,0.938,Belum jatuh tempo,Tidak ada notifikasi
+D-00236,19,2026-09-20,,0,,0.812,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00240,6,2026-10-10,2026-11-06,0,21.0,0.656,Terlewat · pengingat berjalan,Seri pengingat selesai · jeda 30 hari
+D-00243,3,2026-11-02,2026-12-03,1,,0.743,Belum jatuh tempo,Tidak ada notifikasi
+D-00246,26,2026-11-26,2026-12-26,1,,0.735,Belum jatuh tempo,Tidak ada notifikasi
+D-00247,3,2026-09-05,,0,,0.704,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00249,23,2026-11-23,2026-12-23,1,,0.83,Belum jatuh tempo,Tidak ada notifikasi
+D-00258,22,2026-10-22,2026-11-22,0,5.0,0.828,Terlewat · pengingat berjalan,Pengingat 2 pada 02 Dec
+D-00265,23,2026-11-23,2026-12-23,1,,0.747,Belum jatuh tempo,Tidak ada notifikasi
+D-00267,10,2026-11-10,2026-12-10,1,,0.854,Belum jatuh tempo,Tidak ada notifikasi
+D-00268,22,2026-09-22,,0,,0.777,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00276,17,2026-11-17,2026-12-17,1,,0.82,Belum jatuh tempo,Tidak ada notifikasi
+D-00277,8,2026-11-09,2026-12-08,1,,0.752,Belum jatuh tempo,Tidak ada notifikasi
+D-00283,16,2026-09-16,,0,,0.935,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00286,21,2026-11-20,2026-12-21,1,,0.659,Belum jatuh tempo,Tidak ada notifikasi
+D-00287,14,2026-11-14,2026-12-14,1,,0.772,Belum jatuh tempo,Tidak ada notifikasi
+D-00288,22,2026-11-24,2026-12-22,1,,0.943,Belum jatuh tempo,Tidak ada notifikasi
+D-00290,15,2026-11-17,2026-12-15,1,,0.823,Belum jatuh tempo,Tidak ada notifikasi
+D-00297,11,2026-11-12,2026-12-11,1,,0.945,Belum jatuh tempo,Tidak ada notifikasi
+D-00298,6,2026-09-07,,0,,0.633,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00301,20,2026-06-21,,0,,0.922,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00303,1,2026-11-01,2026-12-01,1,,0.917,Belum jatuh tempo,Tidak ada notifikasi
+D-00306,10,2026-11-10,2026-12-10,1,,0.862,Belum jatuh tempo,Tidak ada notifikasi
+D-00307,11,2026-08-12,,0,,0.819,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00309,17,2026-11-19,2026-12-17,1,,0.576,Di luar otomasi,"Keteraturan < 0,6"
+D-00312,13,2026-10-15,2026-11-13,0,14.0,0.732,Terlewat · pengingat berjalan,Pengingat 3 pada 04 Dec
+D-00313,3,2026-08-02,,0,,0.8,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00314,16,2026-08-18,,0,,0.683,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00315,14,2026-11-13,2026-12-14,1,,0.608,Belum jatuh tempo,Tidak ada notifikasi
+D-00317,12,2026-11-11,2026-12-12,1,,0.837,Belum jatuh tempo,Tidak ada notifikasi
+D-00318,26,2026-10-25,2026-11-26,0,1.0,0.749,Masa toleransi,Pengingat 1 pada 29 Nov
+D-00321,8,2026-11-07,2026-12-08,1,,0.595,Di luar otomasi,"Keteraturan < 0,6"
+D-00323,15,2026-09-16,,0,,0.639,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00329,27,2026-11-27,2026-12-27,1,,0.883,Belum jatuh tempo,Tidak ada notifikasi
+D-00331,21,2026-11-22,2026-12-21,1,,0.627,Belum jatuh tempo,Tidak ada notifikasi
+D-00333,9,2026-06-10,,0,,0.596,Di luar otomasi,"Keteraturan < 0,6"
+D-00334,1,2026-11-02,2026-12-01,1,,0.781,Belum jatuh tempo,Tidak ada notifikasi
+D-00335,7,2026-08-06,,0,,0.547,Di luar otomasi,"Keteraturan < 0,6"
+D-00338,22,2026-11-22,2026-12-22,1,,0.708,Belum jatuh tempo,Tidak ada notifikasi
+D-00340,10,2026-11-12,2026-12-10,1,,0.824,Belum jatuh tempo,Tidak ada notifikasi
+D-00342,20,2026-11-20,2026-12-20,1,,0.712,Belum jatuh tempo,Tidak ada notifikasi
+D-00350,16,2026-11-15,2026-12-16,1,,0.782,Belum jatuh tempo,Tidak ada notifikasi
+D-00354,10,2026-08-17,,0,,0.681,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00355,13,2026-08-15,,0,,0.866,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00357,18,2026-11-17,2026-12-18,1,,0.821,Belum jatuh tempo,Tidak ada notifikasi
+D-00358,11,2026-11-10,2026-12-11,1,,0.71,Belum jatuh tempo,Tidak ada notifikasi
+D-00359,12,2026-10-05,2026-11-12,0,15.0,0.726,Terlewat · pengingat berjalan,Pengingat 3 pada 03 Dec
+D-00361,25,2026-11-24,2026-12-25,1,,0.733,Belum jatuh tempo,Tidak ada notifikasi
+D-00362,3,2026-11-03,2026-12-03,1,,0.949,Belum jatuh tempo,Tidak ada notifikasi
+D-00365,3,2026-11-13,2026-12-03,1,,0.632,Belum jatuh tempo,Tidak ada notifikasi
+D-00367,14,2026-11-16,2026-12-14,1,,0.735,Belum jatuh tempo,Tidak ada notifikasi
+D-00372,22,2026-07-22,,0,,0.702,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00374,8,2026-11-10,2026-12-08,1,,0.938,Belum jatuh tempo,Tidak ada notifikasi
+D-00375,14,2026-09-20,,0,,0.748,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00376,19,2026-11-18,2026-12-19,1,,0.699,Belum jatuh tempo,Tidak ada notifikasi
+D-00377,4,2026-11-05,2026-12-04,1,,0.79,Belum jatuh tempo,Tidak ada notifikasi
+D-00380,12,2026-08-12,,0,,0.769,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00384,18,2026-11-18,2026-12-18,1,,0.746,Belum jatuh tempo,Tidak ada notifikasi
+D-00386,28,2026-08-28,,0,,0.724,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00391,12,2026-11-12,2026-12-12,1,,0.633,Belum jatuh tempo,Tidak ada notifikasi
+D-00393,12,2026-11-14,2026-12-12,1,,0.771,Belum jatuh tempo,Tidak ada notifikasi
+D-00394,21,2026-11-20,2026-12-21,1,,0.787,Belum jatuh tempo,Tidak ada notifikasi
+D-00397,18,2026-11-20,2026-12-18,1,,0.815,Belum jatuh tempo,Tidak ada notifikasi
+D-00398,25,2026-07-25,,0,,0.718,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00401,24,2026-11-26,2026-12-24,1,,0.788,Belum jatuh tempo,Tidak ada notifikasi
+D-00407,8,2026-11-13,2026-12-08,1,,0.877,Belum jatuh tempo,Tidak ada notifikasi
+D-00411,23,2026-11-23,2026-12-23,1,,0.74,Belum jatuh tempo,Tidak ada notifikasi
+D-00415,14,2026-08-15,,0,,0.654,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00417,6,2026-11-17,2026-12-06,1,,0.612,Belum jatuh tempo,Tidak ada notifikasi
+D-00418,26,2026-10-28,2026-11-26,0,1.0,0.944,Masa toleransi,Pengingat 1 pada 29 Nov
+D-00421,13,2026-11-14,2026-12-13,1,,0.796,Belum jatuh tempo,Tidak ada notifikasi
+D-00422,24,2026-11-23,2026-12-24,1,,0.787,Belum jatuh tempo,Tidak ada notifikasi
+D-00425,2,2026-11-01,2026-12-02,1,,0.691,Belum jatuh tempo,Tidak ada notifikasi
+D-00427,11,2026-11-13,2026-12-11,1,,0.581,Di luar otomasi,"Keteraturan < 0,6"
+D-00428,11,2026-11-12,2026-12-11,1,,0.789,Belum jatuh tempo,Tidak ada notifikasi
+D-00443,11,2026-11-12,2026-12-11,1,,0.696,Belum jatuh tempo,Tidak ada notifikasi
+D-00444,26,2026-07-26,,0,,0.825,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00447,27,2026-10-26,2026-11-27,0,0.0,0.844,Masa toleransi,Pengingat 1 pada 30 Nov
+D-00449,23,2026-11-24,2026-12-23,1,,0.666,Belum jatuh tempo,Tidak ada notifikasi
+D-00453,21,2026-11-22,2026-12-21,1,,0.697,Belum jatuh tempo,Tidak ada notifikasi
+D-00455,6,2026-11-18,2026-12-06,1,,0.785,Belum jatuh tempo,Tidak ada notifikasi
+D-00456,19,2026-08-18,,0,,0.783,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00457,16,2026-11-16,2026-12-16,1,,0.944,Belum jatuh tempo,Tidak ada notifikasi
+D-00458,20,2026-11-19,2026-12-20,1,,0.784,Belum jatuh tempo,Tidak ada notifikasi
+D-00460,20,2026-07-20,,0,,0.769,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00464,11,2026-11-24,2026-12-11,1,,0.719,Belum jatuh tempo,Tidak ada notifikasi
+D-00472,9,2026-08-08,,0,,0.77,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00473,7,2026-08-06,,0,,0.612,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00489,15,2026-06-15,,0,,0.587,Di luar otomasi,"Keteraturan < 0,6"
+D-00494,21,2026-06-21,,0,,0.732,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00500,10,2026-08-15,,0,,0.729,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00502,26,2026-10-01,2026-11-26,0,1.0,0.87,Masa toleransi,Pengingat 1 pada 29 Nov
+D-00503,1,2026-11-03,2026-12-01,1,,0.829,Belum jatuh tempo,Tidak ada notifikasi
+D-00505,3,2026-11-02,2026-12-03,1,,0.708,Belum jatuh tempo,Tidak ada notifikasi
+D-00507,3,2026-11-03,2026-12-03,1,,0.612,Belum jatuh tempo,Tidak ada notifikasi
+D-00513,13,2026-09-15,,0,,0.813,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00514,24,2026-08-26,,0,,0.622,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00515,28,2026-10-28,2026-11-28,0,0.0,0.959,Belum jatuh tempo,Tidak ada notifikasi
+D-00518,4,2026-11-03,2026-12-04,1,,0.734,Belum jatuh tempo,Tidak ada notifikasi
+D-00520,19,2026-06-18,,0,,0.682,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00521,5,2026-11-06,2026-12-05,1,,0.787,Belum jatuh tempo,Tidak ada notifikasi
+D-00525,28,2026-10-02,2026-11-28,0,0.0,0.817,Belum jatuh tempo,Tidak ada notifikasi
+D-00530,18,2026-07-19,,0,,0.872,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00539,14,2026-11-16,2026-12-14,1,,0.691,Belum jatuh tempo,Tidak ada notifikasi
+D-00541,18,2026-11-20,2026-12-18,1,,0.743,Belum jatuh tempo,Tidak ada notifikasi
+D-00544,26,2026-10-27,2026-11-26,0,1.0,0.682,Masa toleransi,Pengingat 1 pada 29 Nov
+D-00553,28,2026-10-28,2026-11-28,0,0.0,0.77,Belum jatuh tempo,Tidak ada notifikasi
+D-00556,4,2026-10-09,2026-11-04,0,23.0,0.743,Terlewat · pengingat berjalan,Seri pengingat selesai · jeda 30 hari
+D-00558,7,2026-11-07,2026-12-07,1,,0.717,Belum jatuh tempo,Tidak ada notifikasi
+D-00559,10,2026-08-17,,0,,0.674,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00563,2,2026-10-02,2026-11-02,0,25.0,0.808,Terlewat · pengingat berjalan,Seri pengingat selesai · jeda 30 hari
+D-00564,17,2026-07-20,,0,,0.757,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00566,1,2026-11-02,2026-12-01,1,,0.951,Belum jatuh tempo,Tidak ada notifikasi
+D-00569,3,2026-11-02,2026-12-03,1,,0.8,Belum jatuh tempo,Tidak ada notifikasi
+D-00570,23,2026-08-22,,0,,0.719,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00571,8,2026-06-07,,0,,0.699,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00576,23,2026-11-22,2026-12-23,1,,0.635,Belum jatuh tempo,Tidak ada notifikasi
+D-00577,7,2026-11-07,2026-12-07,1,,0.674,Belum jatuh tempo,Tidak ada notifikasi
+D-00578,22,2026-11-23,2026-12-22,1,,0.701,Belum jatuh tempo,Tidak ada notifikasi
+D-00581,5,2026-11-07,2026-12-05,1,,0.833,Belum jatuh tempo,Tidak ada notifikasi
+D-00585,1,2026-11-02,2026-12-01,1,,0.755,Belum jatuh tempo,Tidak ada notifikasi
+D-00588,9,2026-11-08,2026-12-09,1,,0.673,Belum jatuh tempo,Tidak ada notifikasi
+D-00589,27,2026-06-28,,0,,0.847,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00591,16,2026-06-17,,0,,0.925,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00597,8,2026-09-11,,0,,0.772,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00600,22,2026-11-21,2026-12-22,1,,0.933,Belum jatuh tempo,Tidak ada notifikasi
+D-00601,26,2026-10-27,2026-11-26,0,1.0,0.79,Masa toleransi,Pengingat 1 pada 29 Nov
+D-00602,21,2026-11-23,2026-12-21,1,,0.625,Belum jatuh tempo,Tidak ada notifikasi
+D-00605,18,2026-08-21,,0,,0.708,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00611,20,2026-11-21,2026-12-20,1,,0.783,Belum jatuh tempo,Tidak ada notifikasi
+D-00612,24,2026-10-26,2026-11-24,0,3.0,0.938,Masa toleransi,Pengingat 1 pada 27 Nov
+D-00615,26,2026-10-26,2026-11-26,0,1.0,0.555,Di luar otomasi,"Keteraturan < 0,6"
+D-00617,12,2026-07-13,,0,,0.652,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00619,13,2026-09-12,,0,,0.852,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00623,20,2026-11-21,2026-12-20,1,,0.779,Belum jatuh tempo,Tidak ada notifikasi
+D-00625,12,2026-08-11,,0,,0.805,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00627,18,2026-11-20,2026-12-18,1,,0.94,Belum jatuh tempo,Tidak ada notifikasi
+D-00631,26,2026-05-28,,0,,0.67,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00634,9,2026-11-08,2026-12-09,1,,0.77,Belum jatuh tempo,Tidak ada notifikasi
+D-00639,25,2026-07-25,,0,,0.767,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00642,6,2026-11-08,2026-12-06,1,,0.933,Belum jatuh tempo,Tidak ada notifikasi
+D-00643,26,2026-11-27,2026-12-26,1,,0.775,Belum jatuh tempo,Tidak ada notifikasi
+D-00644,15,2026-11-17,2026-12-15,1,,0.755,Belum jatuh tempo,Tidak ada notifikasi
+D-00645,4,2026-08-06,,0,,0.946,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00650,18,2026-11-19,2026-12-18,1,,0.786,Belum jatuh tempo,Tidak ada notifikasi
+D-00651,17,2026-11-19,2026-12-17,1,,0.784,Belum jatuh tempo,Tidak ada notifikasi
+D-00654,20,2026-11-22,2026-12-20,1,,0.703,Belum jatuh tempo,Tidak ada notifikasi
+D-00662,19,2026-11-20,2026-12-19,1,,0.753,Belum jatuh tempo,Tidak ada notifikasi
+D-00665,23,2026-11-23,2026-12-23,1,,0.738,Belum jatuh tempo,Tidak ada notifikasi
+D-00667,2,2026-08-12,,0,,0.853,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00670,27,2026-11-26,2026-12-27,1,,0.781,Belum jatuh tempo,Tidak ada notifikasi
+D-00672,25,2026-07-26,,0,,0.722,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00676,16,2026-08-18,,0,,0.665,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00682,2,2026-11-02,2026-12-02,1,,0.751,Belum jatuh tempo,Tidak ada notifikasi
+D-00685,13,2026-06-12,,0,,0.663,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00687,28,2026-06-28,,0,,0.709,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00688,3,2026-11-02,2026-12-03,1,,0.772,Belum jatuh tempo,Tidak ada notifikasi
+D-00690,5,2026-11-06,2026-12-05,1,,0.782,Belum jatuh tempo,Tidak ada notifikasi
+D-00691,27,2026-10-31,2026-11-27,0,0.0,0.769,Masa toleransi,Pengingat 1 pada 30 Nov
+D-00692,7,2026-11-09,2026-12-07,1,,0.815,Belum jatuh tempo,Tidak ada notifikasi
+D-00693,18,2026-11-20,2026-12-18,1,,0.79,Belum jatuh tempo,Tidak ada notifikasi
+D-00694,19,2026-11-20,2026-12-19,1,,0.741,Belum jatuh tempo,Tidak ada notifikasi
+D-00704,19,2026-11-19,2026-12-19,1,,0.946,Belum jatuh tempo,Tidak ada notifikasi
+D-00708,8,2026-11-09,2026-12-08,1,,0.778,Belum jatuh tempo,Tidak ada notifikasi
+D-00711,14,2026-07-13,,0,,0.76,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00713,9,2026-11-10,2026-12-09,1,,0.836,Belum jatuh tempo,Tidak ada notifikasi
+D-00715,6,2026-11-07,2026-12-06,1,,0.732,Belum jatuh tempo,Tidak ada notifikasi
+D-00719,6,2026-11-08,2026-12-06,1,,0.737,Belum jatuh tempo,Tidak ada notifikasi
+D-00720,3,2026-11-02,2026-12-03,1,,0.708,Belum jatuh tempo,Tidak ada notifikasi
+D-00723,8,2026-08-09,,0,,0.952,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00725,14,2026-10-26,2026-11-14,0,13.0,0.644,Terlewat · pengingat berjalan,Pengingat 3 pada 05 Dec
+D-00728,6,2026-11-08,2026-12-06,1,,0.681,Belum jatuh tempo,Tidak ada notifikasi
+D-00730,14,2026-10-26,2026-11-14,0,13.0,0.769,Terlewat · pengingat berjalan,Pengingat 3 pada 05 Dec
+D-00734,21,2026-11-21,2026-12-21,1,,0.732,Belum jatuh tempo,Tidak ada notifikasi
+D-00739,23,2026-11-22,2026-12-23,1,,0.771,Belum jatuh tempo,Tidak ada notifikasi
+D-00741,20,2026-11-22,2026-12-20,1,,0.769,Belum jatuh tempo,Tidak ada notifikasi
+D-00750,13,2026-08-14,,0,,0.7,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00752,17,2026-06-22,,0,,0.783,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00755,12,2026-11-14,2026-12-12,1,,0.708,Belum jatuh tempo,Tidak ada notifikasi
+D-00757,21,2026-11-21,2026-12-21,1,,0.931,Belum jatuh tempo,Tidak ada notifikasi
+D-00759,5,2026-08-07,,0,,0.672,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00760,23,2026-11-25,2026-12-23,1,,0.848,Belum jatuh tempo,Tidak ada notifikasi
+D-00761,14,2026-11-16,2026-12-14,1,,0.713,Belum jatuh tempo,Tidak ada notifikasi
+D-00765,8,2026-11-09,2026-12-08,1,,0.683,Belum jatuh tempo,Tidak ada notifikasi
+D-00767,20,2026-11-22,2026-12-20,1,,0.626,Belum jatuh tempo,Tidak ada notifikasi
+D-00769,19,2026-11-19,2026-12-19,1,,0.719,Belum jatuh tempo,Tidak ada notifikasi
+D-00772,21,2026-11-20,2026-12-21,1,,0.658,Belum jatuh tempo,Tidak ada notifikasi
+D-00779,19,2026-11-19,2026-12-19,1,,0.708,Belum jatuh tempo,Tidak ada notifikasi
+D-00780,25,2026-11-24,2026-12-25,1,,0.85,Belum jatuh tempo,Tidak ada notifikasi
+D-00783,18,2026-11-17,2026-12-18,1,,0.792,Belum jatuh tempo,Tidak ada notifikasi
+D-00791,8,2026-11-09,2026-12-08,1,,0.81,Belum jatuh tempo,Tidak ada notifikasi
+D-00792,22,2026-11-24,2026-12-22,1,,0.846,Belum jatuh tempo,Tidak ada notifikasi
+D-00799,9,2026-11-08,2026-12-09,1,,0.942,Belum jatuh tempo,Tidak ada notifikasi
+D-00800,14,2026-11-14,2026-12-14,1,,0.669,Belum jatuh tempo,Tidak ada notifikasi
+D-00801,6,2026-11-07,2026-12-06,1,,0.805,Belum jatuh tempo,Tidak ada notifikasi
+D-00805,15,2026-11-17,2026-12-15,1,,0.791,Belum jatuh tempo,Tidak ada notifikasi
+D-00809,23,2026-08-24,,0,,0.943,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00813,9,2026-11-01,2026-12-09,1,,0.804,Belum jatuh tempo,Tidak ada notifikasi
+D-00815,8,2026-11-09,2026-12-08,1,,0.712,Belum jatuh tempo,Tidak ada notifikasi
+D-00819,15,2026-11-16,2026-12-15,1,,0.664,Belum jatuh tempo,Tidak ada notifikasi
+D-00820,26,2026-08-27,,0,,0.757,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00823,25,2026-05-27,,0,,0.69,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00827,2,2026-11-02,2026-12-02,1,,0.614,Belum jatuh tempo,Tidak ada notifikasi
+D-00831,16,2026-07-17,,0,,0.932,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00832,16,2026-08-16,,0,,0.729,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00833,26,2026-06-27,,0,,0.575,Di luar otomasi,"Keteraturan < 0,6"
+D-00837,5,2026-07-04,,0,,0.787,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00840,2,2026-09-04,,0,,0.794,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00842,25,2026-06-26,,0,,0.683,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00847,2,2026-09-04,,0,,0.68,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00849,17,2026-11-18,2026-12-17,1,,0.769,Belum jatuh tempo,Tidak ada notifikasi
+D-00850,13,2026-09-15,,0,,0.844,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00852,10,2026-10-20,2026-11-10,0,17.0,0.773,Terlewat · pengingat berjalan,Pengingat 3 pada 01 Dec
+D-00854,18,2026-11-17,2026-12-18,1,,0.736,Belum jatuh tempo,Tidak ada notifikasi
+D-00855,3,2026-08-24,,0,,0.753,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00861,27,2026-10-28,2026-11-27,0,0.0,0.724,Masa toleransi,Pengingat 1 pada 30 Nov
+D-00863,16,2026-11-18,2026-12-16,1,,0.722,Belum jatuh tempo,Tidak ada notifikasi
+D-00865,24,2026-06-24,,0,,0.647,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00869,24,2026-11-24,2026-12-24,1,,0.758,Belum jatuh tempo,Tidak ada notifikasi
+D-00871,20,2026-10-25,2026-11-20,0,7.0,0.812,Terlewat · pengingat berjalan,Pengingat 2 pada 30 Nov
+D-00872,24,2026-07-25,,0,,0.708,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00875,19,2026-11-20,2026-12-19,1,,0.829,Belum jatuh tempo,Tidak ada notifikasi
+D-00879,21,2026-08-19,,0,,0.598,Di luar otomasi,"Keteraturan < 0,6"
+D-00882,7,2026-11-07,2026-12-07,1,,0.831,Belum jatuh tempo,Tidak ada notifikasi
+D-00883,1,2026-11-02,2026-12-01,1,,0.701,Belum jatuh tempo,Tidak ada notifikasi
+D-00886,3,2026-07-04,,0,,0.76,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00888,4,2026-07-06,,0,,0.749,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00890,25,2026-11-24,2026-12-25,1,,0.738,Belum jatuh tempo,Tidak ada notifikasi
+D-00891,11,2026-07-13,,0,,0.842,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00895,10,2026-11-09,2026-12-10,1,,0.853,Belum jatuh tempo,Tidak ada notifikasi
+D-00899,16,2026-11-16,2026-12-16,1,,0.816,Belum jatuh tempo,Tidak ada notifikasi
+D-00904,15,2026-11-14,2026-12-15,1,,0.695,Belum jatuh tempo,Tidak ada notifikasi
+D-00906,13,2026-10-19,2026-11-13,0,14.0,0.545,Di luar otomasi,"Keteraturan < 0,6"
+D-00908,16,2026-08-20,,0,,0.708,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00912,19,2026-11-18,2026-12-19,1,,0.931,Belum jatuh tempo,Tidak ada notifikasi
+D-00916,21,2026-09-23,,0,,0.738,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00917,21,2026-11-22,2026-12-21,1,,0.771,Belum jatuh tempo,Tidak ada notifikasi
+D-00919,6,2026-11-07,2026-12-06,1,,0.754,Belum jatuh tempo,Tidak ada notifikasi
+D-00920,4,2026-11-03,2026-12-04,1,,0.773,Belum jatuh tempo,Tidak ada notifikasi
+D-00927,10,2026-07-09,,0,,0.827,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00930,1,2026-11-02,2026-12-01,1,,0.946,Belum jatuh tempo,Tidak ada notifikasi
+D-00933,17,2026-11-19,2026-12-17,1,,0.616,Belum jatuh tempo,Tidak ada notifikasi
+D-00935,10,2026-11-12,2026-12-10,1,,0.689,Belum jatuh tempo,Tidak ada notifikasi
+D-00937,17,2026-11-17,2026-12-17,1,,0.824,Belum jatuh tempo,Tidak ada notifikasi
+D-00938,1,2026-08-01,,0,,0.68,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00940,7,2026-07-08,,0,,0.546,Di luar otomasi,"Keteraturan < 0,6"
+D-00941,22,2026-11-22,2026-12-22,1,,0.756,Belum jatuh tempo,Tidak ada notifikasi
+D-00943,4,2026-11-03,2026-12-04,1,,0.957,Belum jatuh tempo,Tidak ada notifikasi
+D-00948,24,2026-07-26,,0,,0.953,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00952,11,2026-11-10,2026-12-11,1,,0.827,Belum jatuh tempo,Tidak ada notifikasi
+D-00953,13,2026-09-15,,0,,0.944,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00954,20,2026-07-19,,0,,0.638,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00956,27,2026-11-26,2026-12-27,1,,0.776,Belum jatuh tempo,Tidak ada notifikasi
+D-00960,23,2026-07-22,,0,,0.801,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00962,26,2026-11-26,2026-12-26,1,,0.939,Belum jatuh tempo,Tidak ada notifikasi
+D-00965,23,2026-11-25,2026-12-23,1,,0.643,Belum jatuh tempo,Tidak ada notifikasi
+D-00966,25,2026-11-25,2026-12-25,1,,0.948,Belum jatuh tempo,Tidak ada notifikasi
+D-00967,23,2026-07-25,,0,,0.72,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00978,12,2026-11-25,2026-12-12,1,,0.519,Di luar otomasi,"Keteraturan < 0,6"
+D-00979,5,2026-11-04,2026-12-05,1,,0.759,Belum jatuh tempo,Tidak ada notifikasi
+D-00980,6,2026-11-05,2026-12-06,1,,0.696,Belum jatuh tempo,Tidak ada notifikasi
+D-00981,7,2026-11-08,2026-12-07,1,,0.94,Belum jatuh tempo,Tidak ada notifikasi
+D-00984,1,2026-11-02,2026-12-01,1,,0.69,Belum jatuh tempo,Tidak ada notifikasi
+D-00985,10,2026-11-09,2026-12-10,1,,0.816,Belum jatuh tempo,Tidak ada notifikasi
+D-00993,16,2026-08-16,,0,,0.743,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-00997,25,2026-11-26,2026-12-25,1,,0.848,Belum jatuh tempo,Tidak ada notifikasi
+D-00998,10,2026-11-10,2026-12-10,1,,0.759,Belum jatuh tempo,Tidak ada notifikasi
+D-01000,24,2026-08-25,,0,,0.547,Di luar otomasi,"Keteraturan < 0,6"
+D-01001,17,2026-07-17,,0,,0.745,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01002,3,2026-11-02,2026-12-03,1,,0.693,Belum jatuh tempo,Tidak ada notifikasi
+D-01005,11,2026-11-13,2026-12-11,1,,0.691,Belum jatuh tempo,Tidak ada notifikasi
+D-01007,4,2026-11-05,2026-12-04,1,,0.714,Belum jatuh tempo,Tidak ada notifikasi
+D-01010,1,2026-11-06,2026-12-01,1,,0.802,Belum jatuh tempo,Tidak ada notifikasi
+D-01013,27,2026-10-28,2026-11-27,0,0.0,0.724,Masa toleransi,Pengingat 1 pada 30 Nov
+D-01014,20,2026-11-21,2026-12-20,1,,0.731,Belum jatuh tempo,Tidak ada notifikasi
+D-01015,18,2026-11-18,2026-12-18,1,,0.667,Belum jatuh tempo,Tidak ada notifikasi
+D-01016,10,2026-11-10,2026-12-10,1,,0.809,Belum jatuh tempo,Tidak ada notifikasi
+D-01017,3,2026-11-05,2026-12-03,1,,0.783,Belum jatuh tempo,Tidak ada notifikasi
+D-01018,14,2026-11-15,2026-12-14,1,,0.939,Belum jatuh tempo,Tidak ada notifikasi
+D-01024,10,2026-11-11,2026-12-10,1,,0.845,Belum jatuh tempo,Tidak ada notifikasi
+D-01026,3,2026-09-05,,0,,0.618,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01027,15,2026-09-14,,0,,0.761,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01030,7,2026-11-08,2026-12-07,1,,0.717,Belum jatuh tempo,Tidak ada notifikasi
+D-01031,14,2026-11-16,2026-12-14,1,,0.719,Belum jatuh tempo,Tidak ada notifikasi
+D-01036,23,2026-11-23,2026-12-23,1,,0.682,Belum jatuh tempo,Tidak ada notifikasi
+D-01037,15,2026-11-17,2026-12-15,1,,0.696,Belum jatuh tempo,Tidak ada notifikasi
+D-01043,8,2026-11-08,2026-12-08,1,,0.759,Belum jatuh tempo,Tidak ada notifikasi
+D-01046,18,2026-09-10,,0,,0.691,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01049,12,2026-10-17,2026-11-12,0,15.0,0.767,Terlewat · pengingat berjalan,Pengingat 3 pada 03 Dec
+D-01051,4,2026-11-04,2026-12-04,1,,0.778,Belum jatuh tempo,Tidak ada notifikasi
+D-01052,2,2026-11-03,2026-12-02,1,,0.748,Belum jatuh tempo,Tidak ada notifikasi
+D-01053,7,2026-11-09,2026-12-07,1,,0.713,Belum jatuh tempo,Tidak ada notifikasi
+D-01055,28,2026-10-28,2026-11-28,0,0.0,0.739,Belum jatuh tempo,Tidak ada notifikasi
+D-01063,10,2026-11-12,2026-12-10,1,,0.697,Belum jatuh tempo,Tidak ada notifikasi
+D-01066,15,2026-05-15,,0,,0.807,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01067,12,2026-11-12,2026-12-12,1,,0.801,Belum jatuh tempo,Tidak ada notifikasi
+D-01069,26,2026-06-27,,0,,0.425,Di luar otomasi,"Keteraturan < 0,6"
+D-01073,15,2026-07-16,,0,,0.746,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01078,10,2026-11-09,2026-12-10,1,,0.762,Belum jatuh tempo,Tidak ada notifikasi
+D-01080,27,2026-11-26,2026-12-27,1,,0.856,Belum jatuh tempo,Tidak ada notifikasi
+D-01081,23,2026-11-22,2026-12-23,1,,0.788,Belum jatuh tempo,Tidak ada notifikasi
+D-01082,20,2026-11-20,2026-12-20,1,,0.838,Belum jatuh tempo,Tidak ada notifikasi
+D-01088,23,2026-11-25,2026-12-23,1,,0.798,Belum jatuh tempo,Tidak ada notifikasi
+D-01089,24,2026-11-25,2026-12-24,1,,0.78,Belum jatuh tempo,Tidak ada notifikasi
+D-01096,20,2026-10-20,2026-11-20,0,7.0,0.815,Terlewat · pengingat berjalan,Pengingat 2 pada 30 Nov
+D-01099,10,2026-11-09,2026-12-10,1,,0.868,Belum jatuh tempo,Tidak ada notifikasi
+D-01101,4,2026-11-05,2026-12-04,1,,0.773,Belum jatuh tempo,Tidak ada notifikasi
+D-01104,19,2026-11-19,2026-12-19,1,,0.72,Belum jatuh tempo,Tidak ada notifikasi
+D-01105,22,2026-07-24,,0,,0.494,Di luar otomasi,"Keteraturan < 0,6"
+D-01106,11,2026-11-13,2026-12-11,1,,0.763,Belum jatuh tempo,Tidak ada notifikasi
+D-01107,20,2026-11-22,2026-12-20,1,,0.67,Belum jatuh tempo,Tidak ada notifikasi
+D-01108,1,2026-07-01,,0,,0.675,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01109,26,2026-11-26,2026-12-26,1,,0.951,Belum jatuh tempo,Tidak ada notifikasi
+D-01112,26,2026-08-27,,0,,0.671,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01114,5,2026-11-06,2026-12-05,1,,0.717,Belum jatuh tempo,Tidak ada notifikasi
+D-01115,2,2026-06-02,,0,,0.695,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01119,18,2026-11-18,2026-12-18,1,,0.736,Belum jatuh tempo,Tidak ada notifikasi
+D-01120,21,2026-08-24,,0,,0.771,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01124,27,2026-06-27,,0,,0.947,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01126,22,2026-06-21,,0,,0.735,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01130,20,2026-11-21,2026-12-20,1,,0.657,Belum jatuh tempo,Tidak ada notifikasi
+D-01132,7,2026-08-13,,0,,0.684,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01134,14,2026-08-14,,0,,0.829,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01138,13,2026-11-15,2026-12-13,1,,0.753,Belum jatuh tempo,Tidak ada notifikasi
+D-01140,23,2026-11-23,2026-12-23,1,,0.796,Belum jatuh tempo,Tidak ada notifikasi
+D-01141,14,2026-11-15,2026-12-14,1,,0.709,Belum jatuh tempo,Tidak ada notifikasi
+D-01143,12,2026-11-14,2026-12-12,1,,0.841,Belum jatuh tempo,Tidak ada notifikasi
+D-01148,19,2026-11-18,2026-12-19,1,,0.568,Di luar otomasi,"Keteraturan < 0,6"
+D-01151,21,2026-08-16,,0,,0.728,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01153,24,2026-11-25,2026-12-24,1,,0.934,Belum jatuh tempo,Tidak ada notifikasi
+D-01154,8,2026-11-08,2026-12-08,1,,0.781,Belum jatuh tempo,Tidak ada notifikasi
+D-01158,28,2026-10-28,2026-11-28,0,0.0,0.827,Belum jatuh tempo,Tidak ada notifikasi
+D-01159,14,2026-11-16,2026-12-14,1,,0.913,Belum jatuh tempo,Tidak ada notifikasi
+D-01165,24,2026-11-23,2026-12-24,1,,0.847,Belum jatuh tempo,Tidak ada notifikasi
+D-01168,14,2026-11-13,2026-12-14,1,,0.578,Di luar otomasi,"Keteraturan < 0,6"
+D-01169,13,2026-11-12,2026-12-13,1,,0.724,Belum jatuh tempo,Tidak ada notifikasi
+D-01172,13,2026-07-12,,0,,0.756,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01174,7,2026-07-08,,0,,0.739,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01178,3,2026-11-03,2026-12-03,1,,0.748,Belum jatuh tempo,Tidak ada notifikasi
+D-01179,8,2026-10-08,2026-11-08,0,19.0,0.522,Di luar otomasi,"Keteraturan < 0,6"
+D-01184,3,2026-09-04,,0,,0.749,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01185,25,2026-07-24,,0,,0.732,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01192,22,2026-11-22,2026-12-22,1,,0.656,Belum jatuh tempo,Tidak ada notifikasi
+D-01193,4,2026-11-03,2026-12-04,1,,0.839,Belum jatuh tempo,Tidak ada notifikasi
+D-01195,28,2026-10-27,2026-11-28,0,0.0,0.721,Belum jatuh tempo,Tidak ada notifikasi
+D-01196,19,2026-11-19,2026-12-19,1,,0.903,Belum jatuh tempo,Tidak ada notifikasi
+D-01202,2,2026-11-01,2026-12-02,1,,0.69,Belum jatuh tempo,Tidak ada notifikasi
+D-01209,17,2026-06-16,,0,,0.939,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01210,17,2026-11-16,2026-12-17,1,,0.889,Belum jatuh tempo,Tidak ada notifikasi
+D-01211,2,2026-11-01,2026-12-02,1,,0.803,Belum jatuh tempo,Tidak ada notifikasi
+D-01213,7,2026-11-06,2026-12-07,1,,0.696,Belum jatuh tempo,Tidak ada notifikasi
+D-01221,6,2026-11-08,2026-12-06,1,,0.94,Belum jatuh tempo,Tidak ada notifikasi
+D-01223,25,2026-11-24,2026-12-25,1,,0.827,Belum jatuh tempo,Tidak ada notifikasi
+D-01224,23,2026-11-24,2026-12-23,1,,0.797,Belum jatuh tempo,Tidak ada notifikasi
+D-01225,18,2026-11-20,2026-12-18,1,,0.662,Belum jatuh tempo,Tidak ada notifikasi
+D-01227,20,2026-11-22,2026-12-20,1,,0.722,Belum jatuh tempo,Tidak ada notifikasi
+D-01229,13,2026-08-14,,0,,0.699,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01230,28,2026-10-27,2026-11-28,0,0.0,0.772,Belum jatuh tempo,Tidak ada notifikasi
+D-01231,1,2026-07-01,,0,,0.822,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01234,6,2026-09-12,,0,,0.789,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01236,15,2026-11-17,2026-12-15,1,,0.778,Belum jatuh tempo,Tidak ada notifikasi
+D-01237,20,2026-11-19,2026-12-20,1,,0.755,Belum jatuh tempo,Tidak ada notifikasi
+D-01238,11,2026-11-13,2026-12-11,1,,0.738,Belum jatuh tempo,Tidak ada notifikasi
+D-01240,21,2026-11-23,2026-12-21,1,,0.846,Belum jatuh tempo,Tidak ada notifikasi
+D-01243,9,2026-07-11,,0,,0.636,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01246,23,2026-11-22,2026-12-23,1,,0.768,Belum jatuh tempo,Tidak ada notifikasi
+D-01249,2,2026-11-03,2026-12-02,1,,0.664,Belum jatuh tempo,Tidak ada notifikasi
+D-01250,9,2026-11-11,2026-12-09,1,,0.757,Belum jatuh tempo,Tidak ada notifikasi
+D-01252,19,2026-11-18,2026-12-19,1,,0.928,Belum jatuh tempo,Tidak ada notifikasi
+D-01256,15,2026-11-15,2026-12-15,1,,0.744,Belum jatuh tempo,Tidak ada notifikasi
+D-01259,6,2026-11-06,2026-12-06,1,,0.806,Belum jatuh tempo,Tidak ada notifikasi
+D-01264,20,2026-11-19,2026-12-20,1,,0.702,Belum jatuh tempo,Tidak ada notifikasi
+D-01272,6,2026-11-08,2026-12-06,1,,0.736,Belum jatuh tempo,Tidak ada notifikasi
+D-01273,18,2026-09-20,,0,,0.744,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01274,13,2026-10-14,2026-11-13,0,14.0,0.715,Terlewat · pengingat berjalan,Pengingat 3 pada 04 Dec
+D-01275,1,2026-11-02,2026-12-01,1,,0.764,Belum jatuh tempo,Tidak ada notifikasi
+D-01280,19,2026-11-20,2026-12-19,1,,0.792,Belum jatuh tempo,Tidak ada notifikasi
+D-01281,19,2026-11-18,2026-12-19,1,,0.748,Belum jatuh tempo,Tidak ada notifikasi
+D-01284,25,2026-09-30,,0,,0.748,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01285,8,2026-10-08,2026-11-08,0,19.0,0.769,Terlewat · pengingat berjalan,Pengingat 3 pada 29 Nov
+D-01289,19,2026-08-18,,0,,0.94,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01290,21,2026-08-21,,0,,0.806,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01291,21,2026-11-22,2026-12-21,1,,0.543,Di luar otomasi,"Keteraturan < 0,6"
+D-01297,22,2026-11-24,2026-12-22,1,,0.729,Belum jatuh tempo,Tidak ada notifikasi
+D-01299,15,2026-11-14,2026-12-15,1,,0.752,Belum jatuh tempo,Tidak ada notifikasi
+D-01303,28,2026-10-27,2026-11-28,0,0.0,0.928,Belum jatuh tempo,Tidak ada notifikasi
+D-01305,2,2026-11-04,2026-12-02,1,,0.831,Belum jatuh tempo,Tidak ada notifikasi
+D-01306,24,2026-11-25,2026-12-24,1,,0.851,Belum jatuh tempo,Tidak ada notifikasi
+D-01307,25,2026-09-28,,0,,0.71,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01308,4,2026-11-05,2026-12-04,1,,0.757,Belum jatuh tempo,Tidak ada notifikasi
+D-01311,23,2026-11-22,2026-12-23,1,,0.584,Di luar otomasi,"Keteraturan < 0,6"
+D-01316,8,2026-11-09,2026-12-08,1,,0.781,Belum jatuh tempo,Tidak ada notifikasi
+D-01317,17,2026-11-19,2026-12-17,1,,0.704,Belum jatuh tempo,Tidak ada notifikasi
+D-01318,28,2026-10-28,2026-11-28,0,0.0,0.968,Belum jatuh tempo,Tidak ada notifikasi
+D-01320,2,2026-11-01,2026-12-02,1,,0.742,Belum jatuh tempo,Tidak ada notifikasi
+D-01321,1,2026-11-01,2026-12-01,1,,0.767,Belum jatuh tempo,Tidak ada notifikasi
+D-01326,8,2026-08-10,,0,,0.648,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01331,7,2026-11-09,2026-12-07,1,,0.714,Belum jatuh tempo,Tidak ada notifikasi
+D-01338,24,2026-11-26,2026-12-24,1,,0.944,Belum jatuh tempo,Tidak ada notifikasi
+D-01344,15,2026-11-15,2026-12-15,1,,0.783,Belum jatuh tempo,Tidak ada notifikasi
+D-01346,27,2026-10-28,2026-11-27,0,0.0,0.672,Masa toleransi,Pengingat 1 pada 30 Nov
+D-01347,24,2026-11-24,2026-12-24,1,,0.798,Belum jatuh tempo,Tidak ada notifikasi
+D-01351,2,2026-11-02,2026-12-02,1,,0.799,Belum jatuh tempo,Tidak ada notifikasi
+D-01354,13,2026-11-12,2026-12-13,1,,0.692,Belum jatuh tempo,Tidak ada notifikasi
+D-01356,2,2026-07-02,,0,,0.742,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01359,2,2026-11-02,2026-12-02,1,,0.735,Belum jatuh tempo,Tidak ada notifikasi
+D-01362,21,2026-06-23,,0,,0.613,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01363,20,2026-06-20,,0,,0.719,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01370,7,2026-11-20,2026-12-07,1,,0.698,Belum jatuh tempo,Tidak ada notifikasi
+D-01371,28,2026-11-01,2026-12-28,1,,0.786,Belum jatuh tempo,Tidak ada notifikasi
+D-01373,2,2026-11-01,2026-12-02,1,,0.721,Belum jatuh tempo,Tidak ada notifikasi
+D-01374,19,2026-11-18,2026-12-19,1,,0.935,Belum jatuh tempo,Tidak ada notifikasi
+D-01375,6,2026-11-08,2026-12-06,1,,0.648,Belum jatuh tempo,Tidak ada notifikasi
+D-01377,12,2026-11-13,2026-12-12,1,,0.61,Belum jatuh tempo,Tidak ada notifikasi
+D-01379,12,2026-11-14,2026-12-12,1,,0.736,Belum jatuh tempo,Tidak ada notifikasi
+D-01380,22,2026-11-01,2026-12-22,1,,0.795,Belum jatuh tempo,Tidak ada notifikasi
+D-01385,25,2026-11-24,2026-12-25,1,,0.868,Belum jatuh tempo,Tidak ada notifikasi
+D-01388,7,2026-08-31,,0,,0.833,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01389,24,2026-11-25,2026-12-24,1,,0.793,Belum jatuh tempo,Tidak ada notifikasi
+D-01390,14,2026-11-15,2026-12-14,1,,0.695,Belum jatuh tempo,Tidak ada notifikasi
+D-01392,2,2026-11-04,2026-12-02,1,,0.765,Belum jatuh tempo,Tidak ada notifikasi
+D-01395,5,2026-07-04,,0,,0.684,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01396,8,2026-11-07,2026-12-08,1,,0.795,Belum jatuh tempo,Tidak ada notifikasi
+D-01397,23,2026-08-22,,0,,0.729,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01400,10,2026-09-23,,0,,0.807,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01402,22,2026-11-23,2026-12-22,1,,0.882,Belum jatuh tempo,Tidak ada notifikasi
+D-01409,28,2026-08-28,,0,,0.651,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01411,28,2026-10-27,2026-11-28,0,0.0,0.665,Belum jatuh tempo,Tidak ada notifikasi
+D-01413,9,2026-11-10,2026-12-09,1,,0.669,Belum jatuh tempo,Tidak ada notifikasi
+D-01415,17,2026-08-17,,0,,0.827,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01416,22,2026-07-23,,0,,0.711,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01418,7,2026-11-08,2026-12-07,1,,0.852,Belum jatuh tempo,Tidak ada notifikasi
+D-01420,3,2026-11-04,2026-12-03,1,,0.794,Belum jatuh tempo,Tidak ada notifikasi
+D-01421,27,2026-11-27,2026-12-27,1,,0.752,Belum jatuh tempo,Tidak ada notifikasi
+D-01423,19,2026-11-18,2026-12-19,1,,0.777,Belum jatuh tempo,Tidak ada notifikasi
+D-01432,20,2026-11-22,2026-12-20,1,,0.74,Belum jatuh tempo,Tidak ada notifikasi
+D-01438,6,2026-11-05,2026-12-06,1,,0.764,Belum jatuh tempo,Tidak ada notifikasi
+D-01444,9,2026-11-10,2026-12-09,1,,0.704,Belum jatuh tempo,Tidak ada notifikasi
+D-01447,4,2026-11-03,2026-12-04,1,,0.721,Belum jatuh tempo,Tidak ada notifikasi
+D-01448,6,2026-11-06,2026-12-06,1,,0.695,Belum jatuh tempo,Tidak ada notifikasi
+D-01453,21,2026-10-26,2026-11-21,0,6.0,0.724,Terlewat · pengingat berjalan,Pengingat 2 pada 01 Dec
+D-01455,23,2026-11-25,2026-12-23,1,,0.682,Belum jatuh tempo,Tidak ada notifikasi
+D-01456,7,2026-11-09,2026-12-07,1,,0.784,Belum jatuh tempo,Tidak ada notifikasi
+D-01457,19,2026-08-19,,0,,0.823,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01458,2,2026-05-02,,0,,0.633,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01459,19,2026-11-19,2026-12-19,1,,0.747,Belum jatuh tempo,Tidak ada notifikasi
+D-01460,19,2026-11-21,2026-12-19,1,,0.736,Belum jatuh tempo,Tidak ada notifikasi
+D-01464,22,2026-07-21,,0,,0.759,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01470,6,2026-11-07,2026-12-06,1,,0.741,Belum jatuh tempo,Tidak ada notifikasi
+D-01471,9,2026-07-31,,0,,0.805,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01476,1,2026-11-01,2026-12-01,1,,0.739,Belum jatuh tempo,Tidak ada notifikasi
+D-01480,2,2026-09-04,,0,,0.707,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01481,19,2026-11-19,2026-12-19,1,,0.74,Belum jatuh tempo,Tidak ada notifikasi
+D-01482,22,2026-11-24,2026-12-22,1,,0.807,Belum jatuh tempo,Tidak ada notifikasi
+D-01486,27,2026-10-28,2026-11-27,0,0.0,0.77,Masa toleransi,Pengingat 1 pada 30 Nov
+D-01487,16,2026-07-18,,0,,0.784,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01488,11,2026-11-12,2026-12-11,1,,0.77,Belum jatuh tempo,Tidak ada notifikasi
+D-01489,24,2026-11-24,2026-12-24,1,,0.775,Belum jatuh tempo,Tidak ada notifikasi
+D-01493,28,2026-10-28,2026-11-28,0,0.0,0.62,Belum jatuh tempo,Tidak ada notifikasi
+D-01495,23,2026-11-23,2026-12-23,1,,0.795,Belum jatuh tempo,Tidak ada notifikasi
+D-01501,18,2026-11-18,2026-12-18,1,,0.855,Belum jatuh tempo,Tidak ada notifikasi
+D-01502,25,2026-11-27,2026-12-25,1,,0.703,Belum jatuh tempo,Tidak ada notifikasi
+D-01503,11,2026-07-11,,0,,0.73,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01504,10,2026-11-12,2026-12-10,1,,0.934,Belum jatuh tempo,Tidak ada notifikasi
+D-01505,5,2026-11-06,2026-12-05,1,,0.712,Belum jatuh tempo,Tidak ada notifikasi
+D-01507,8,2026-07-08,,0,,0.753,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01514,11,2026-11-12,2026-12-11,1,,0.783,Belum jatuh tempo,Tidak ada notifikasi
+D-01515,27,2026-11-26,2026-12-27,1,,0.727,Belum jatuh tempo,Tidak ada notifikasi
+D-01517,17,2026-11-17,2026-12-17,1,,0.838,Belum jatuh tempo,Tidak ada notifikasi
+D-01520,14,2026-11-14,2026-12-14,1,,0.812,Belum jatuh tempo,Tidak ada notifikasi
+D-01522,19,2026-10-25,2026-11-19,0,8.0,0.656,Terlewat · pengingat berjalan,Pengingat 2 pada 29 Nov
+D-01528,14,2026-11-16,2026-12-14,1,,0.813,Belum jatuh tempo,Tidak ada notifikasi
+D-01531,25,2026-07-25,,0,,0.731,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01532,4,2026-11-04,2026-12-04,1,,0.717,Belum jatuh tempo,Tidak ada notifikasi
+D-01533,19,2026-11-19,2026-12-19,1,,0.74,Belum jatuh tempo,Tidak ada notifikasi
+D-01535,19,2026-11-20,2026-12-19,1,,0.801,Belum jatuh tempo,Tidak ada notifikasi
+D-01540,14,2026-11-16,2026-12-14,1,,0.731,Belum jatuh tempo,Tidak ada notifikasi
+D-01556,14,2026-08-13,,0,,0.826,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01558,2,2026-10-02,2026-11-02,0,25.0,0.954,Terlewat · pengingat berjalan,Seri pengingat selesai · jeda 30 hari
+D-01559,26,2026-08-26,,0,,0.896,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01561,25,2026-09-05,,0,,0.721,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01564,4,2026-09-04,,0,,0.744,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01575,1,2026-11-01,2026-12-01,1,,0.692,Belum jatuh tempo,Tidak ada notifikasi
+D-01576,12,2026-11-13,2026-12-12,1,,0.777,Belum jatuh tempo,Tidak ada notifikasi
+D-01577,1,2026-11-01,2026-12-01,1,,0.675,Belum jatuh tempo,Tidak ada notifikasi
+D-01583,20,2026-07-20,,0,,0.69,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01584,17,2026-11-16,2026-12-17,1,,0.861,Belum jatuh tempo,Tidak ada notifikasi
+D-01586,1,2026-11-02,2026-12-01,1,,0.83,Belum jatuh tempo,Tidak ada notifikasi
+D-01588,20,2026-11-22,2026-12-20,1,,0.782,Belum jatuh tempo,Tidak ada notifikasi
+D-01591,22,2026-11-24,2026-12-22,1,,0.889,Belum jatuh tempo,Tidak ada notifikasi
+D-01596,23,2026-11-24,2026-12-23,1,,0.763,Belum jatuh tempo,Tidak ada notifikasi
+D-01599,13,2026-08-19,,0,,0.795,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01600,11,2026-08-18,,0,,0.735,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01601,2,2026-11-01,2026-12-02,1,,0.825,Belum jatuh tempo,Tidak ada notifikasi
+D-01602,17,2026-08-18,,0,,0.619,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01604,4,2026-11-05,2026-12-04,1,,0.879,Belum jatuh tempo,Tidak ada notifikasi
+D-01605,13,2026-11-14,2026-12-13,1,,0.817,Belum jatuh tempo,Tidak ada notifikasi
+D-01606,18,2026-07-17,,0,,0.843,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01607,19,2026-06-19,,0,,0.715,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01608,6,2026-11-06,2026-12-06,1,,0.824,Belum jatuh tempo,Tidak ada notifikasi
+D-01609,3,2026-08-04,,0,,0.937,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01613,6,2026-11-05,2026-12-06,1,,0.948,Belum jatuh tempo,Tidak ada notifikasi
+D-01614,2,2026-11-04,2026-12-02,1,,0.81,Belum jatuh tempo,Tidak ada notifikasi
+D-01615,19,2026-11-20,2026-12-19,1,,0.556,Di luar otomasi,"Keteraturan < 0,6"
+D-01621,27,2026-11-27,2026-12-27,1,,0.733,Belum jatuh tempo,Tidak ada notifikasi
+D-01623,11,2026-11-13,2026-12-11,1,,0.803,Belum jatuh tempo,Tidak ada notifikasi
+D-01624,9,2026-11-11,2026-12-09,1,,0.706,Belum jatuh tempo,Tidak ada notifikasi
+D-01634,19,2026-11-18,2026-12-19,1,,0.738,Belum jatuh tempo,Tidak ada notifikasi
+D-01638,19,2026-11-18,2026-12-19,1,,0.795,Belum jatuh tempo,Tidak ada notifikasi
+D-01639,18,2026-08-20,,0,,0.748,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01640,7,2026-09-09,,0,,0.571,Di luar otomasi,"Keteraturan < 0,6"
+D-01641,7,2026-11-09,2026-12-07,1,,0.865,Belum jatuh tempo,Tidak ada notifikasi
+D-01646,22,2026-11-22,2026-12-22,1,,0.736,Belum jatuh tempo,Tidak ada notifikasi
+D-01653,12,2026-11-13,2026-12-12,1,,0.746,Belum jatuh tempo,Tidak ada notifikasi
+D-01657,15,2026-09-15,,0,,0.58,Di luar otomasi,"Keteraturan < 0,6"
+D-01661,27,2026-10-27,2026-11-27,0,0.0,0.763,Masa toleransi,Pengingat 1 pada 30 Nov
+D-01664,8,2026-11-08,2026-12-08,1,,0.77,Belum jatuh tempo,Tidak ada notifikasi
+D-01666,10,2026-11-09,2026-12-10,1,,0.759,Belum jatuh tempo,Tidak ada notifikasi
+D-01672,5,2026-11-05,2026-12-05,1,,0.658,Belum jatuh tempo,Tidak ada notifikasi
+D-01673,15,2026-11-15,2026-12-15,1,,0.917,Belum jatuh tempo,Tidak ada notifikasi
+D-01675,5,2026-09-04,,0,,0.702,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01680,11,2026-07-10,,0,,0.733,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01692,15,2026-06-16,,0,,0.75,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01694,25,2026-06-26,,0,,0.744,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01696,12,2026-11-13,2026-12-12,1,,0.787,Belum jatuh tempo,Tidak ada notifikasi
+D-01697,3,2026-11-05,2026-12-03,1,,0.809,Belum jatuh tempo,Tidak ada notifikasi
+D-01701,16,2026-11-16,2026-12-16,1,,0.863,Belum jatuh tempo,Tidak ada notifikasi
+D-01702,11,2026-11-13,2026-12-11,1,,0.627,Belum jatuh tempo,Tidak ada notifikasi
+D-01703,25,2026-11-26,2026-12-25,1,,0.833,Belum jatuh tempo,Tidak ada notifikasi
+D-01705,17,2026-07-18,,0,,0.773,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01706,10,2026-11-09,2026-12-10,1,,0.69,Belum jatuh tempo,Tidak ada notifikasi
+D-01715,9,2026-10-12,2026-11-09,0,18.0,0.539,Di luar otomasi,"Keteraturan < 0,6"
+D-01716,11,2026-11-12,2026-12-11,1,,0.669,Belum jatuh tempo,Tidak ada notifikasi
+D-01717,15,2026-11-19,2026-12-15,1,,0.591,Di luar otomasi,"Keteraturan < 0,6"
+D-01724,20,2026-09-30,,0,,0.658,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01725,7,2026-11-07,2026-12-07,1,,0.753,Belum jatuh tempo,Tidak ada notifikasi
+D-01726,8,2026-08-21,,0,,0.856,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01729,1,2026-08-03,,0,,0.682,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01737,1,2026-07-01,,0,,0.757,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01740,21,2026-08-22,,0,,0.94,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01743,9,2026-11-08,2026-12-09,1,,0.772,Belum jatuh tempo,Tidak ada notifikasi
+D-01744,9,2026-11-11,2026-12-09,1,,0.736,Belum jatuh tempo,Tidak ada notifikasi
+D-01745,23,2026-11-25,2026-12-23,1,,0.793,Belum jatuh tempo,Tidak ada notifikasi
+D-01747,28,2026-10-27,2026-11-28,0,0.0,0.741,Belum jatuh tempo,Tidak ada notifikasi
+D-01748,15,2026-08-17,,0,,0.801,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01750,5,2026-08-17,,0,,0.712,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01751,21,2026-10-24,2026-11-21,0,6.0,0.868,Terlewat · pengingat berjalan,Pengingat 2 pada 01 Dec
+D-01755,28,2026-09-28,,0,,0.966,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01757,23,2026-11-22,2026-12-23,1,,0.79,Belum jatuh tempo,Tidak ada notifikasi
+D-01758,27,2026-11-27,2026-12-27,1,,0.778,Belum jatuh tempo,Tidak ada notifikasi
+D-01759,13,2026-11-12,2026-12-13,1,,0.688,Belum jatuh tempo,Tidak ada notifikasi
+D-01761,7,2026-11-07,2026-12-07,1,,0.667,Belum jatuh tempo,Tidak ada notifikasi
+D-01767,9,2026-11-08,2026-12-09,1,,0.684,Belum jatuh tempo,Tidak ada notifikasi
+D-01768,26,2026-09-01,,0,,0.771,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01770,9,2026-11-10,2026-12-09,1,,0.78,Belum jatuh tempo,Tidak ada notifikasi
+D-01773,8,2026-11-07,2026-12-08,1,,0.746,Belum jatuh tempo,Tidak ada notifikasi
+D-01778,12,2026-10-12,2026-11-12,0,15.0,0.746,Terlewat · pengingat berjalan,Pengingat 3 pada 03 Dec
+D-01781,7,2026-11-08,2026-12-07,1,,0.646,Belum jatuh tempo,Tidak ada notifikasi
+D-01784,13,2026-11-14,2026-12-13,1,,0.702,Belum jatuh tempo,Tidak ada notifikasi
+D-01791,6,2026-09-05,,0,,0.766,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01796,25,2026-07-26,,0,,0.602,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01797,5,2026-11-04,2026-12-05,1,,0.764,Belum jatuh tempo,Tidak ada notifikasi
+D-01798,15,2026-11-14,2026-12-15,1,,0.693,Belum jatuh tempo,Tidak ada notifikasi
+D-01799,15,2026-11-15,2026-12-15,1,,0.939,Belum jatuh tempo,Tidak ada notifikasi
+D-01802,16,2026-11-16,2026-12-16,1,,0.627,Belum jatuh tempo,Tidak ada notifikasi
+D-01804,14,2026-08-16,,0,,0.832,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01805,27,2026-11-27,2026-12-27,1,,0.758,Belum jatuh tempo,Tidak ada notifikasi
+D-01807,22,2026-07-22,,0,,0.733,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01810,28,2026-07-28,,0,,0.734,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01819,3,2026-11-02,2026-12-03,1,,0.646,Belum jatuh tempo,Tidak ada notifikasi
+D-01820,16,2026-11-18,2026-12-16,1,,0.935,Belum jatuh tempo,Tidak ada notifikasi
+D-01829,27,2026-11-27,2026-12-27,1,,0.534,Di luar otomasi,"Keteraturan < 0,6"
+D-01830,24,2026-07-25,,0,,0.793,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01832,18,2026-11-18,2026-12-18,1,,0.799,Belum jatuh tempo,Tidak ada notifikasi
+D-01837,22,2026-11-23,2026-12-22,1,,0.942,Belum jatuh tempo,Tidak ada notifikasi
+D-01839,24,2026-08-17,,0,,0.691,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01840,26,2026-08-31,,0,,0.935,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01844,9,2026-11-11,2026-12-09,1,,0.675,Belum jatuh tempo,Tidak ada notifikasi
+D-01845,28,2026-10-28,2026-11-28,0,0.0,0.658,Belum jatuh tempo,Tidak ada notifikasi
+D-01849,16,2026-08-17,,0,,0.717,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01851,4,2026-09-06,,0,,0.702,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01852,7,2026-09-06,,0,,0.728,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01853,27,2026-08-26,,0,,0.849,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01854,2,2026-11-04,2026-12-02,1,,0.67,Belum jatuh tempo,Tidak ada notifikasi
+D-01855,15,2026-11-16,2026-12-15,1,,0.729,Belum jatuh tempo,Tidak ada notifikasi
+D-01856,19,2026-06-20,,0,,0.693,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01858,12,2026-07-11,,0,,0.818,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01861,4,2026-07-04,,0,,0.703,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01862,28,2026-10-28,2026-11-28,0,0.0,0.621,Belum jatuh tempo,Tidak ada notifikasi
+D-01863,24,2026-10-26,2026-11-24,0,3.0,0.81,Masa toleransi,Pengingat 1 pada 27 Nov
+D-01865,11,2026-11-10,2026-12-11,1,,0.937,Belum jatuh tempo,Tidak ada notifikasi
+D-01868,23,2026-11-24,2026-12-23,1,,0.608,Belum jatuh tempo,Tidak ada notifikasi
+D-01869,27,2026-08-28,,0,,0.769,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01871,1,2026-11-03,2026-12-01,1,,0.796,Belum jatuh tempo,Tidak ada notifikasi
+D-01875,11,2026-11-10,2026-12-11,1,,0.614,Belum jatuh tempo,Tidak ada notifikasi
+D-01877,13,2026-11-12,2026-12-13,1,,0.758,Belum jatuh tempo,Tidak ada notifikasi
+D-01878,25,2026-11-15,2026-12-25,1,,0.608,Belum jatuh tempo,Tidak ada notifikasi
+D-01881,5,2026-11-18,2026-12-05,1,,0.613,Belum jatuh tempo,Tidak ada notifikasi
+D-01884,26,2026-11-27,2026-12-26,1,,0.772,Belum jatuh tempo,Tidak ada notifikasi
+D-01885,11,2026-08-10,,0,,0.759,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01887,6,2026-11-06,2026-12-06,1,,0.725,Belum jatuh tempo,Tidak ada notifikasi
+D-01888,10,2026-11-10,2026-12-10,1,,0.724,Belum jatuh tempo,Tidak ada notifikasi
+D-01889,6,2026-11-06,2026-12-06,1,,0.943,Belum jatuh tempo,Tidak ada notifikasi
+D-01891,6,2026-11-07,2026-12-06,1,,0.942,Belum jatuh tempo,Tidak ada notifikasi
+D-01895,3,2026-11-04,2026-12-03,1,,0.829,Belum jatuh tempo,Tidak ada notifikasi
+D-01897,22,2026-11-24,2026-12-22,1,,0.534,Di luar otomasi,"Keteraturan < 0,6"
+D-01899,13,2026-08-12,,0,,0.714,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01901,25,2026-06-24,,0,,0.782,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01902,5,2026-11-06,2026-12-05,1,,0.842,Belum jatuh tempo,Tidak ada notifikasi
+D-01903,10,2026-09-21,,0,,0.891,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01904,17,2026-11-17,2026-12-17,1,,0.896,Belum jatuh tempo,Tidak ada notifikasi
+D-01907,13,2026-11-15,2026-12-13,1,,0.93,Belum jatuh tempo,Tidak ada notifikasi
+D-01910,8,2026-11-10,2026-12-08,1,,0.729,Belum jatuh tempo,Tidak ada notifikasi
+D-01912,3,2026-11-03,2026-12-03,1,,0.937,Belum jatuh tempo,Tidak ada notifikasi
+D-01913,6,2026-11-08,2026-12-06,1,,0.855,Belum jatuh tempo,Tidak ada notifikasi
+D-01914,7,2026-08-07,,0,,0.736,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01915,5,2026-11-04,2026-12-05,1,,0.867,Belum jatuh tempo,Tidak ada notifikasi
+D-01916,1,2026-11-01,2026-12-01,1,,0.728,Belum jatuh tempo,Tidak ada notifikasi
+D-01918,2,2026-11-03,2026-12-02,1,,0.635,Belum jatuh tempo,Tidak ada notifikasi
+D-01921,20,2026-11-22,2026-12-20,1,,0.809,Belum jatuh tempo,Tidak ada notifikasi
+D-01922,21,2026-08-21,,0,,0.724,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01923,14,2026-11-15,2026-12-14,1,,0.753,Belum jatuh tempo,Tidak ada notifikasi
+D-01929,1,2026-08-03,,0,,0.857,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01932,28,2026-07-28,,0,,0.738,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01935,17,2026-09-23,,0,,0.813,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01940,11,2026-11-12,2026-12-11,1,,0.651,Belum jatuh tempo,Tidak ada notifikasi
+D-01942,3,2026-11-04,2026-12-03,1,,0.72,Belum jatuh tempo,Tidak ada notifikasi
+D-01946,14,2026-07-14,,0,,0.744,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01951,7,2026-11-09,2026-12-07,1,,0.829,Belum jatuh tempo,Tidak ada notifikasi
+D-01953,21,2026-11-20,2026-12-21,1,,0.779,Belum jatuh tempo,Tidak ada notifikasi
+D-01955,16,2026-11-15,2026-12-16,1,,0.88,Belum jatuh tempo,Tidak ada notifikasi
+D-01956,12,2026-11-14,2026-12-12,1,,0.678,Belum jatuh tempo,Tidak ada notifikasi
+D-01957,11,2026-11-10,2026-12-11,1,,0.717,Belum jatuh tempo,Tidak ada notifikasi
+D-01958,23,2026-11-23,2026-12-23,1,,0.718,Belum jatuh tempo,Tidak ada notifikasi
+D-01960,14,2026-11-14,2026-12-14,1,,0.684,Belum jatuh tempo,Tidak ada notifikasi
+D-01964,3,2026-06-05,,0,,0.945,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01965,16,2026-11-15,2026-12-16,1,,0.804,Belum jatuh tempo,Tidak ada notifikasi
+D-01976,8,2026-08-10,,0,,0.599,Di luar otomasi,"Keteraturan < 0,6"
+D-01977,24,2026-11-24,2026-12-24,1,,0.957,Belum jatuh tempo,Tidak ada notifikasi
+D-01979,18,2026-11-20,2026-12-18,1,,0.722,Belum jatuh tempo,Tidak ada notifikasi
+D-01980,3,2026-11-03,2026-12-03,1,,0.752,Belum jatuh tempo,Tidak ada notifikasi
+D-01982,14,2026-11-16,2026-12-14,1,,0.839,Belum jatuh tempo,Tidak ada notifikasi
+D-01986,15,2026-07-27,,0,,0.845,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01987,18,2026-11-20,2026-12-18,1,,0.792,Belum jatuh tempo,Tidak ada notifikasi
+D-01990,19,2026-07-21,,0,,0.71,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-01993,2,2026-11-03,2026-12-02,1,,0.724,Belum jatuh tempo,Tidak ada notifikasi
+D-01999,26,2026-10-02,2026-11-26,0,1.0,0.755,Masa toleransi,Pengingat 1 pada 29 Nov
+D-02001,23,2026-11-25,2026-12-23,1,,0.825,Belum jatuh tempo,Tidak ada notifikasi
+D-02002,19,2026-07-18,,0,,0.785,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02003,6,2026-08-08,,0,,0.777,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02006,26,2026-08-28,,0,,0.603,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02008,18,2026-11-18,2026-12-18,1,,0.946,Belum jatuh tempo,Tidak ada notifikasi
+D-02010,7,2026-11-06,2026-12-07,1,,0.773,Belum jatuh tempo,Tidak ada notifikasi
+D-02011,1,2026-11-03,2026-12-01,1,,0.822,Belum jatuh tempo,Tidak ada notifikasi
+D-02015,4,2026-11-04,2026-12-04,1,,0.855,Belum jatuh tempo,Tidak ada notifikasi
+D-02016,3,2026-06-02,,0,,0.777,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02018,22,2026-09-27,,0,,0.747,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02019,16,2026-11-15,2026-12-16,1,,0.677,Belum jatuh tempo,Tidak ada notifikasi
+D-02020,14,2026-10-19,2026-11-14,0,13.0,0.787,Terlewat · pengingat berjalan,Pengingat 3 pada 05 Dec
+D-02022,19,2026-11-19,2026-12-19,1,,0.796,Belum jatuh tempo,Tidak ada notifikasi
+D-02024,23,2026-11-24,2026-12-23,1,,0.716,Belum jatuh tempo,Tidak ada notifikasi
+D-02025,21,2026-11-22,2026-12-21,1,,0.77,Belum jatuh tempo,Tidak ada notifikasi
+D-02029,7,2026-09-07,,0,,0.749,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02030,3,2026-09-08,,0,,0.669,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02032,1,2026-08-01,,0,,0.75,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02034,12,2026-07-13,,0,,0.711,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02041,20,2026-07-19,,0,,0.912,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02043,1,2026-11-03,2026-12-01,1,,0.796,Belum jatuh tempo,Tidak ada notifikasi
+D-02044,27,2026-09-17,,0,,0.899,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02045,26,2026-08-25,,0,,0.846,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02049,14,2026-07-15,,0,,0.669,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02051,3,2026-11-03,2026-12-03,1,,0.674,Belum jatuh tempo,Tidak ada notifikasi
+D-02053,5,2026-11-05,2026-12-05,1,,0.935,Belum jatuh tempo,Tidak ada notifikasi
+D-02057,3,2026-08-05,,0,,0.716,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02061,13,2026-11-15,2026-12-13,1,,0.946,Belum jatuh tempo,Tidak ada notifikasi
+D-02063,6,2026-11-06,2026-12-06,1,,0.868,Belum jatuh tempo,Tidak ada notifikasi
+D-02064,18,2026-11-17,2026-12-18,1,,0.802,Belum jatuh tempo,Tidak ada notifikasi
+D-02065,2,2026-09-01,,0,,0.939,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02068,22,2026-11-24,2026-12-22,1,,0.603,Belum jatuh tempo,Tidak ada notifikasi
+D-02071,3,2026-11-02,2026-12-03,1,,0.811,Belum jatuh tempo,Tidak ada notifikasi
+D-02076,21,2026-11-21,2026-12-21,1,,0.598,Di luar otomasi,"Keteraturan < 0,6"
+D-02077,9,2026-11-08,2026-12-09,1,,0.847,Belum jatuh tempo,Tidak ada notifikasi
+D-02078,2,2026-11-01,2026-12-02,1,,0.583,Di luar otomasi,"Keteraturan < 0,6"
+D-02081,3,2026-07-03,,0,,0.804,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02083,22,2026-11-22,2026-12-22,1,,0.812,Belum jatuh tempo,Tidak ada notifikasi
+D-02088,8,2026-08-09,,0,,0.755,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02089,19,2026-07-18,,0,,0.711,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02092,22,2026-07-21,,0,,0.756,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02095,27,2026-10-28,2026-11-27,0,0.0,0.727,Masa toleransi,Pengingat 1 pada 30 Nov
+D-02097,23,2026-07-22,,0,,0.623,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02098,2,2026-08-02,,0,,0.833,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02099,9,2026-11-10,2026-12-09,1,,0.712,Belum jatuh tempo,Tidak ada notifikasi
+D-02103,18,2026-11-20,2026-12-18,1,,0.758,Belum jatuh tempo,Tidak ada notifikasi
+D-02104,15,2026-11-15,2026-12-15,1,,0.646,Belum jatuh tempo,Tidak ada notifikasi
+D-02107,21,2026-11-20,2026-12-21,1,,0.79,Belum jatuh tempo,Tidak ada notifikasi
+D-02109,19,2026-11-18,2026-12-19,1,,0.768,Belum jatuh tempo,Tidak ada notifikasi
+D-02110,1,2026-11-03,2026-12-01,1,,0.756,Belum jatuh tempo,Tidak ada notifikasi
+D-02112,12,2026-11-14,2026-12-12,1,,0.589,Di luar otomasi,"Keteraturan < 0,6"
+D-02113,23,2026-11-22,2026-12-23,1,,0.923,Belum jatuh tempo,Tidak ada notifikasi
+D-02114,19,2026-11-20,2026-12-19,1,,0.708,Belum jatuh tempo,Tidak ada notifikasi
+D-02117,25,2026-11-26,2026-12-25,1,,0.724,Belum jatuh tempo,Tidak ada notifikasi
+D-02123,14,2026-11-16,2026-12-14,1,,0.762,Belum jatuh tempo,Tidak ada notifikasi
+D-02124,11,2026-09-12,,0,,0.943,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02128,9,2026-11-08,2026-12-09,1,,0.726,Belum jatuh tempo,Tidak ada notifikasi
+D-02132,20,2026-11-19,2026-12-20,1,,0.877,Belum jatuh tempo,Tidak ada notifikasi
+D-02134,18,2026-11-19,2026-12-18,1,,0.945,Belum jatuh tempo,Tidak ada notifikasi
+D-02136,20,2026-11-19,2026-12-20,1,,0.771,Belum jatuh tempo,Tidak ada notifikasi
+D-02140,20,2026-11-21,2026-12-20,1,,0.742,Belum jatuh tempo,Tidak ada notifikasi
+D-02142,28,2026-10-28,2026-11-28,0,0.0,0.791,Belum jatuh tempo,Tidak ada notifikasi
+D-02143,6,2026-11-07,2026-12-06,1,,0.757,Belum jatuh tempo,Tidak ada notifikasi
+D-02145,19,2026-06-18,,0,,0.794,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02147,1,2026-11-01,2026-12-01,1,,0.752,Belum jatuh tempo,Tidak ada notifikasi
+D-02148,6,2026-11-08,2026-12-06,1,,0.77,Belum jatuh tempo,Tidak ada notifikasi
+D-02154,4,2026-11-05,2026-12-04,1,,0.684,Belum jatuh tempo,Tidak ada notifikasi
+D-02157,8,2026-11-09,2026-12-08,1,,0.735,Belum jatuh tempo,Tidak ada notifikasi
+D-02158,5,2026-07-04,,0,,0.804,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02159,23,2026-11-23,2026-12-23,1,,0.843,Belum jatuh tempo,Tidak ada notifikasi
+D-02165,13,2026-11-15,2026-12-13,1,,0.811,Belum jatuh tempo,Tidak ada notifikasi
+D-02167,22,2026-11-24,2026-12-22,1,,0.808,Belum jatuh tempo,Tidak ada notifikasi
+D-02168,6,2026-11-05,2026-12-06,1,,0.826,Belum jatuh tempo,Tidak ada notifikasi
+D-02170,14,2026-11-14,2026-12-14,1,,0.843,Belum jatuh tempo,Tidak ada notifikasi
+D-02172,13,2026-11-12,2026-12-13,1,,0.876,Belum jatuh tempo,Tidak ada notifikasi
+D-02180,22,2026-11-24,2026-12-22,1,,0.637,Belum jatuh tempo,Tidak ada notifikasi
+D-02181,24,2026-11-25,2026-12-24,1,,0.92,Belum jatuh tempo,Tidak ada notifikasi
+D-02184,21,2026-08-26,,0,,0.745,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02192,22,2026-11-23,2026-12-22,1,,0.748,Belum jatuh tempo,Tidak ada notifikasi
+D-02193,8,2026-11-10,2026-12-08,1,,0.698,Belum jatuh tempo,Tidak ada notifikasi
+D-02198,8,2026-10-07,2026-11-08,0,19.0,0.778,Terlewat · pengingat berjalan,Pengingat 3 pada 29 Nov
+D-02203,17,2026-11-17,2026-12-17,1,,0.711,Belum jatuh tempo,Tidak ada notifikasi
+D-02204,20,2026-09-19,,0,,0.824,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02205,17,2026-11-16,2026-12-17,1,,0.772,Belum jatuh tempo,Tidak ada notifikasi
+D-02206,21,2026-06-22,,0,,0.647,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02208,27,2026-08-27,,0,,0.8,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02211,5,2026-11-06,2026-12-05,1,,0.682,Belum jatuh tempo,Tidak ada notifikasi
+D-02212,4,2026-08-03,,0,,0.779,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02216,21,2026-06-23,,0,,0.737,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02218,24,2026-08-28,,0,,0.778,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02219,14,2026-11-14,2026-12-14,1,,0.78,Belum jatuh tempo,Tidak ada notifikasi
+D-02221,12,2026-07-13,,0,,0.701,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02222,17,2026-11-18,2026-12-17,1,,0.734,Belum jatuh tempo,Tidak ada notifikasi
+D-02223,22,2026-06-22,,0,,0.826,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02226,4,2026-11-04,2026-12-04,1,,0.678,Belum jatuh tempo,Tidak ada notifikasi
+D-02229,12,2026-11-12,2026-12-12,1,,0.706,Belum jatuh tempo,Tidak ada notifikasi
+D-02230,24,2026-11-26,2026-12-24,1,,0.924,Belum jatuh tempo,Tidak ada notifikasi
+D-02231,3,2026-08-03,,0,,0.681,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02236,18,2026-11-20,2026-12-18,1,,0.757,Belum jatuh tempo,Tidak ada notifikasi
+D-02239,22,2026-11-22,2026-12-22,1,,0.818,Belum jatuh tempo,Tidak ada notifikasi
+D-02246,2,2026-09-02,,0,,0.746,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02252,11,2026-08-14,,0,,0.765,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02255,25,2026-11-24,2026-12-25,1,,0.816,Belum jatuh tempo,Tidak ada notifikasi
+D-02257,21,2026-10-04,2026-11-21,0,6.0,0.723,Terlewat · pengingat berjalan,Pengingat 2 pada 01 Dec
+D-02260,8,2026-09-09,,0,,0.754,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02262,6,2026-11-08,2026-12-06,1,,0.863,Belum jatuh tempo,Tidak ada notifikasi
+D-02263,4,2026-11-10,2026-12-04,1,,0.924,Belum jatuh tempo,Tidak ada notifikasi
+D-02264,6,2026-11-08,2026-12-06,1,,0.737,Belum jatuh tempo,Tidak ada notifikasi
+D-02265,7,2026-08-16,,0,,0.923,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02266,23,2026-11-24,2026-12-23,1,,0.751,Belum jatuh tempo,Tidak ada notifikasi
+D-02267,1,2026-11-03,2026-12-01,1,,0.96,Belum jatuh tempo,Tidak ada notifikasi
+D-02276,1,2026-07-01,,0,,0.674,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02286,16,2026-08-20,,0,,0.676,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02289,16,2026-11-16,2026-12-16,1,,0.787,Belum jatuh tempo,Tidak ada notifikasi
+D-02290,1,2026-11-02,2026-12-01,1,,0.692,Belum jatuh tempo,Tidak ada notifikasi
+D-02291,7,2026-07-09,,0,,0.711,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02303,17,2026-11-16,2026-12-17,1,,0.801,Belum jatuh tempo,Tidak ada notifikasi
+D-02304,16,2026-08-15,,0,,0.772,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02307,5,2026-11-04,2026-12-05,1,,0.783,Belum jatuh tempo,Tidak ada notifikasi
+D-02309,3,2026-11-02,2026-12-03,1,,0.749,Belum jatuh tempo,Tidak ada notifikasi
+D-02310,3,2026-08-03,,0,,0.832,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02311,21,2026-11-22,2026-12-21,1,,0.657,Belum jatuh tempo,Tidak ada notifikasi
+D-02315,5,2026-11-06,2026-12-05,1,,0.801,Belum jatuh tempo,Tidak ada notifikasi
+D-02318,10,2026-11-09,2026-12-10,1,,0.795,Belum jatuh tempo,Tidak ada notifikasi
+D-02319,2,2026-08-04,,0,,0.947,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02320,5,2026-11-06,2026-12-05,1,,0.635,Belum jatuh tempo,Tidak ada notifikasi
+D-02326,5,2026-09-06,,0,,0.779,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02327,9,2026-07-08,,0,,0.699,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02330,28,2026-11-03,2026-12-28,1,,0.734,Belum jatuh tempo,Tidak ada notifikasi
+D-02332,6,2026-08-17,,0,,0.728,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02335,26,2026-08-26,,0,,0.669,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02338,10,2026-08-11,,0,,0.688,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02343,21,2026-07-23,,0,,0.694,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02346,22,2026-09-21,,0,,0.637,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02350,8,2026-11-07,2026-12-08,1,,0.8,Belum jatuh tempo,Tidak ada notifikasi
+D-02353,10,2026-11-10,2026-12-10,1,,0.763,Belum jatuh tempo,Tidak ada notifikasi
+D-02355,5,2026-11-07,2026-12-05,1,,0.791,Belum jatuh tempo,Tidak ada notifikasi
+D-02357,7,2026-11-09,2026-12-07,1,,0.759,Belum jatuh tempo,Tidak ada notifikasi
+D-02361,7,2026-11-06,2026-12-07,1,,0.753,Belum jatuh tempo,Tidak ada notifikasi
+D-02364,28,2026-10-28,2026-11-28,0,0.0,0.721,Belum jatuh tempo,Tidak ada notifikasi
+D-02372,7,2026-11-08,2026-12-07,1,,0.776,Belum jatuh tempo,Tidak ada notifikasi
+D-02374,8,2026-11-07,2026-12-08,1,,0.796,Belum jatuh tempo,Tidak ada notifikasi
+D-02381,26,2026-07-28,,0,,0.838,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02386,25,2026-07-26,,0,,0.683,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02390,13,2026-08-12,,0,,0.686,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02394,20,2026-11-21,2026-12-20,1,,0.841,Belum jatuh tempo,Tidak ada notifikasi
+D-02396,27,2026-05-27,,0,,0.7,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02398,18,2026-11-18,2026-12-18,1,,0.832,Belum jatuh tempo,Tidak ada notifikasi
+D-02399,17,2026-11-19,2026-12-17,1,,0.786,Belum jatuh tempo,Tidak ada notifikasi
+D-02405,21,2026-11-23,2026-12-21,1,,0.815,Belum jatuh tempo,Tidak ada notifikasi
+D-02411,25,2026-11-27,2026-12-25,1,,0.834,Belum jatuh tempo,Tidak ada notifikasi
+D-02413,22,2026-06-24,,0,,0.728,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02415,15,2026-11-16,2026-12-15,1,,0.835,Belum jatuh tempo,Tidak ada notifikasi
+D-02417,7,2026-11-06,2026-12-07,1,,0.742,Belum jatuh tempo,Tidak ada notifikasi
+D-02418,14,2026-11-13,2026-12-14,1,,0.659,Belum jatuh tempo,Tidak ada notifikasi
+D-02419,14,2026-10-15,2026-11-14,0,13.0,0.659,Terlewat · pengingat berjalan,Pengingat 3 pada 05 Dec
+D-02420,27,2026-08-28,,0,,0.8,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02426,7,2026-11-09,2026-12-07,1,,0.732,Belum jatuh tempo,Tidak ada notifikasi
+D-02430,21,2026-07-21,,0,,0.946,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02432,22,2026-11-24,2026-12-22,1,,0.851,Belum jatuh tempo,Tidak ada notifikasi
+D-02434,19,2026-11-19,2026-12-19,1,,0.66,Belum jatuh tempo,Tidak ada notifikasi
+D-02435,15,2026-08-17,,0,,0.778,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02443,11,2026-11-11,2026-12-11,1,,0.89,Belum jatuh tempo,Tidak ada notifikasi
+D-02444,20,2026-11-22,2026-12-20,1,,0.783,Belum jatuh tempo,Tidak ada notifikasi
+D-02445,28,2026-10-28,2026-11-28,0,0.0,0.767,Belum jatuh tempo,Tidak ada notifikasi
+D-02447,18,2026-11-19,2026-12-18,1,,0.731,Belum jatuh tempo,Tidak ada notifikasi
+D-02448,9,2026-11-10,2026-12-09,1,,0.662,Belum jatuh tempo,Tidak ada notifikasi
+D-02449,20,2026-11-21,2026-12-20,1,,0.669,Belum jatuh tempo,Tidak ada notifikasi
+D-02452,13,2026-11-15,2026-12-13,1,,0.805,Belum jatuh tempo,Tidak ada notifikasi
+D-02454,9,2026-11-09,2026-12-09,1,,0.836,Belum jatuh tempo,Tidak ada notifikasi
+D-02457,1,2026-11-04,2026-12-01,1,,0.801,Belum jatuh tempo,Tidak ada notifikasi
+D-02460,4,2026-08-04,,0,,0.853,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02465,7,2026-11-07,2026-12-07,1,,0.822,Belum jatuh tempo,Tidak ada notifikasi
+D-02471,16,2026-11-15,2026-12-16,1,,0.789,Belum jatuh tempo,Tidak ada notifikasi
+D-02472,20,2026-11-21,2026-12-20,1,,0.938,Belum jatuh tempo,Tidak ada notifikasi
+D-02478,1,2026-11-01,2026-12-01,1,,0.782,Belum jatuh tempo,Tidak ada notifikasi
+D-02479,27,2026-07-27,,0,,0.957,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02482,16,2026-11-18,2026-12-16,1,,0.763,Belum jatuh tempo,Tidak ada notifikasi
+D-02483,25,2026-07-26,,0,,0.39,Di luar otomasi,"Keteraturan < 0,6"
+D-02489,21,2026-08-23,,0,,0.732,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02490,5,2026-07-06,,0,,0.749,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02494,2,2026-11-03,2026-12-02,1,,0.767,Belum jatuh tempo,Tidak ada notifikasi
+D-02498,1,2026-08-01,,0,,0.947,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02499,10,2026-11-10,2026-12-10,1,,0.934,Belum jatuh tempo,Tidak ada notifikasi
+D-02500,25,2026-11-24,2026-12-25,1,,0.715,Belum jatuh tempo,Tidak ada notifikasi
+D-02501,15,2026-11-16,2026-12-15,1,,0.625,Belum jatuh tempo,Tidak ada notifikasi
+D-02506,11,2026-10-24,2026-11-11,0,16.0,0.596,Di luar otomasi,"Keteraturan < 0,6"
+D-02516,5,2026-11-04,2026-12-05,1,,0.825,Belum jatuh tempo,Tidak ada notifikasi
+D-02519,10,2026-11-09,2026-12-10,1,,0.802,Belum jatuh tempo,Tidak ada notifikasi
+D-02526,26,2026-11-25,2026-12-26,1,,0.744,Belum jatuh tempo,Tidak ada notifikasi
+D-02527,25,2026-11-26,2026-12-25,1,,0.781,Belum jatuh tempo,Tidak ada notifikasi
+D-02534,19,2026-11-20,2026-12-19,1,,0.683,Belum jatuh tempo,Tidak ada notifikasi
+D-02536,2,2026-11-01,2026-12-02,1,,0.753,Belum jatuh tempo,Tidak ada notifikasi
+D-02551,6,2026-11-08,2026-12-06,1,,0.685,Belum jatuh tempo,Tidak ada notifikasi
+D-02552,16,2026-11-15,2026-12-16,1,,0.786,Belum jatuh tempo,Tidak ada notifikasi
+D-02554,24,2026-11-26,2026-12-24,1,,0.69,Belum jatuh tempo,Tidak ada notifikasi
+D-02556,2,2026-08-02,,0,,0.721,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02558,2,2026-10-06,2026-11-02,0,25.0,0.59,Di luar otomasi,"Keteraturan < 0,6"
+D-02559,4,2026-11-05,2026-12-04,1,,0.738,Belum jatuh tempo,Tidak ada notifikasi
+D-02568,24,2026-11-23,2026-12-24,1,,0.561,Di luar otomasi,"Keteraturan < 0,6"
+D-02569,7,2026-06-08,,0,,0.731,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02576,28,2026-08-28,,0,,0.773,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02578,4,2026-09-03,,0,,0.719,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02581,22,2026-08-21,,0,,0.653,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02586,21,2026-11-20,2026-12-21,1,,0.792,Belum jatuh tempo,Tidak ada notifikasi
+D-02593,11,2026-11-10,2026-12-11,1,,0.739,Belum jatuh tempo,Tidak ada notifikasi
+D-02594,24,2026-11-23,2026-12-24,1,,0.729,Belum jatuh tempo,Tidak ada notifikasi
+D-02595,14,2026-08-16,,0,,0.772,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02596,14,2026-10-19,2026-11-14,0,13.0,0.611,Terlewat · pengingat berjalan,Pengingat 3 pada 05 Dec
+D-02600,5,2026-08-07,,0,,0.948,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02601,21,2026-08-25,,0,,0.631,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02603,27,2026-11-26,2026-12-27,1,,0.694,Belum jatuh tempo,Tidak ada notifikasi
+D-02604,17,2026-11-18,2026-12-17,1,,0.845,Belum jatuh tempo,Tidak ada notifikasi
+D-02606,20,2026-11-19,2026-12-20,1,,0.676,Belum jatuh tempo,Tidak ada notifikasi
+D-02609,7,2026-11-20,2026-12-07,1,,0.801,Belum jatuh tempo,Tidak ada notifikasi
+D-02611,18,2026-11-20,2026-12-18,1,,0.748,Belum jatuh tempo,Tidak ada notifikasi
+D-02612,9,2026-08-11,,0,,0.777,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02615,10,2026-11-12,2026-12-10,1,,0.95,Belum jatuh tempo,Tidak ada notifikasi
+D-02618,4,2026-11-06,2026-12-04,1,,0.728,Belum jatuh tempo,Tidak ada notifikasi
+D-02619,21,2026-06-21,,0,,0.719,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02623,18,2026-11-19,2026-12-18,1,,0.703,Belum jatuh tempo,Tidak ada notifikasi
+D-02625,6,2026-08-05,,0,,0.637,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02626,23,2026-11-22,2026-12-23,1,,0.751,Belum jatuh tempo,Tidak ada notifikasi
+D-02627,24,2026-11-17,2026-12-24,1,,0.576,Di luar otomasi,"Keteraturan < 0,6"
+D-02629,26,2026-10-28,2026-11-26,0,1.0,0.669,Masa toleransi,Pengingat 1 pada 29 Nov
+D-02630,9,2026-08-11,,0,,0.705,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02631,17,2026-11-16,2026-12-17,1,,0.71,Belum jatuh tempo,Tidak ada notifikasi
+D-02633,8,2026-11-10,2026-12-08,1,,0.567,Di luar otomasi,"Keteraturan < 0,6"
+D-02634,27,2026-10-28,2026-11-27,0,0.0,0.651,Masa toleransi,Pengingat 1 pada 30 Nov
+D-02637,7,2026-07-08,,0,,0.768,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02638,13,2026-11-13,2026-12-13,1,,0.743,Belum jatuh tempo,Tidak ada notifikasi
+D-02642,1,2026-11-03,2026-12-01,1,,0.959,Belum jatuh tempo,Tidak ada notifikasi
+D-02644,4,2026-11-05,2026-12-04,1,,0.853,Belum jatuh tempo,Tidak ada notifikasi
+D-02653,11,2026-11-13,2026-12-11,1,,0.804,Belum jatuh tempo,Tidak ada notifikasi
+D-02654,2,2026-11-01,2026-12-02,1,,0.812,Belum jatuh tempo,Tidak ada notifikasi
+D-02655,15,2026-05-16,,0,,0.712,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02657,26,2026-08-18,,0,,0.862,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02662,8,2026-11-10,2026-12-08,1,,0.917,Belum jatuh tempo,Tidak ada notifikasi
+D-02664,14,2026-07-13,,0,,0.809,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02669,20,2026-11-22,2026-12-20,1,,0.873,Belum jatuh tempo,Tidak ada notifikasi
+D-02670,22,2026-11-21,2026-12-22,1,,0.56,Di luar otomasi,"Keteraturan < 0,6"
+D-02671,24,2026-11-25,2026-12-24,1,,0.935,Belum jatuh tempo,Tidak ada notifikasi
+D-02673,12,2026-11-11,2026-12-12,1,,0.742,Belum jatuh tempo,Tidak ada notifikasi
+D-02677,8,2026-11-10,2026-12-08,1,,0.685,Belum jatuh tempo,Tidak ada notifikasi
+D-02678,6,2026-11-08,2026-12-06,1,,0.935,Belum jatuh tempo,Tidak ada notifikasi
+D-02679,8,2026-11-07,2026-12-08,1,,0.69,Belum jatuh tempo,Tidak ada notifikasi
+D-02681,28,2026-10-27,2026-11-28,0,0.0,0.654,Belum jatuh tempo,Tidak ada notifikasi
+D-02682,15,2026-08-16,,0,,0.812,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02684,24,2026-11-26,2026-12-24,1,,0.788,Belum jatuh tempo,Tidak ada notifikasi
+D-02704,7,2026-11-09,2026-12-07,1,,0.936,Belum jatuh tempo,Tidak ada notifikasi
+D-02712,27,2026-11-27,2026-12-27,1,,0.776,Belum jatuh tempo,Tidak ada notifikasi
+D-02713,11,2026-11-12,2026-12-11,1,,0.829,Belum jatuh tempo,Tidak ada notifikasi
+D-02719,26,2026-11-25,2026-12-26,1,,0.805,Belum jatuh tempo,Tidak ada notifikasi
+D-02729,3,2026-11-02,2026-12-03,1,,0.886,Belum jatuh tempo,Tidak ada notifikasi
+D-02732,12,2026-11-13,2026-12-12,1,,0.943,Belum jatuh tempo,Tidak ada notifikasi
+D-02733,28,2026-10-27,2026-11-28,0,0.0,0.639,Belum jatuh tempo,Tidak ada notifikasi
+D-02734,15,2026-11-17,2026-12-15,1,,0.744,Belum jatuh tempo,Tidak ada notifikasi
+D-02735,19,2026-11-20,2026-12-19,1,,0.792,Belum jatuh tempo,Tidak ada notifikasi
+D-02736,18,2026-07-18,,0,,0.78,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02738,4,2026-10-05,2026-11-04,0,23.0,0.933,Terlewat · pengingat berjalan,Seri pengingat selesai · jeda 30 hari
+D-02740,28,2026-10-28,2026-11-28,0,0.0,0.735,Belum jatuh tempo,Tidak ada notifikasi
+D-02741,9,2026-08-13,,0,,0.672,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02742,12,2026-11-14,2026-12-12,1,,0.947,Belum jatuh tempo,Tidak ada notifikasi
+D-02743,26,2026-10-27,2026-11-26,0,1.0,0.78,Masa toleransi,Pengingat 1 pada 29 Nov
+D-02745,1,2026-07-01,,0,,0.714,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02749,16,2026-11-16,2026-12-16,1,,0.646,Belum jatuh tempo,Tidak ada notifikasi
+D-02750,7,2026-09-11,,0,,0.701,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02755,4,2026-09-05,,0,,0.822,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02757,17,2026-11-19,2026-12-17,1,,0.821,Belum jatuh tempo,Tidak ada notifikasi
+D-02761,1,2026-11-01,2026-12-01,1,,0.634,Belum jatuh tempo,Tidak ada notifikasi
+D-02762,3,2026-11-05,2026-12-03,1,,0.753,Belum jatuh tempo,Tidak ada notifikasi
+D-02765,9,2026-11-08,2026-12-09,1,,0.747,Belum jatuh tempo,Tidak ada notifikasi
+D-02766,9,2026-09-08,,0,,0.5,Di luar otomasi,"Keteraturan < 0,6"
+D-02767,21,2026-07-20,,0,,0.693,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02769,27,2026-10-27,2026-11-27,0,0.0,0.605,Masa toleransi,Pengingat 1 pada 30 Nov
+D-02770,24,2026-11-24,2026-12-24,1,,0.754,Belum jatuh tempo,Tidak ada notifikasi
+D-02771,1,2026-07-02,,0,,0.769,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02775,13,2026-11-15,2026-12-13,1,,0.766,Belum jatuh tempo,Tidak ada notifikasi
+D-02776,26,2026-07-25,,0,,0.739,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02779,4,2026-11-05,2026-12-04,1,,0.753,Belum jatuh tempo,Tidak ada notifikasi
+D-02782,14,2026-10-15,2026-11-14,0,13.0,0.718,Terlewat · pengingat berjalan,Pengingat 3 pada 05 Dec
+D-02783,4,2026-07-03,,0,,0.75,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02788,14,2026-11-13,2026-12-14,1,,0.754,Belum jatuh tempo,Tidak ada notifikasi
+D-02790,19,2026-11-20,2026-12-19,1,,0.692,Belum jatuh tempo,Tidak ada notifikasi
+D-02791,22,2026-08-15,,0,,0.594,Di luar otomasi,"Keteraturan < 0,6"
+D-02795,22,2026-10-26,2026-11-22,0,5.0,0.839,Terlewat · pengingat berjalan,Pengingat 2 pada 02 Dec
+D-02796,22,2026-09-13,,0,,0.887,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02797,24,2026-09-29,,0,,0.804,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02798,20,2026-08-22,,0,,0.63,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02799,8,2026-11-07,2026-12-08,1,,0.701,Belum jatuh tempo,Tidak ada notifikasi
+D-02801,18,2026-11-18,2026-12-18,1,,0.818,Belum jatuh tempo,Tidak ada notifikasi
+D-02804,20,2026-11-22,2026-12-20,1,,0.671,Belum jatuh tempo,Tidak ada notifikasi
+D-02807,11,2026-08-17,,0,,0.766,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02808,10,2026-08-10,,0,,0.708,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02811,7,2026-09-13,,0,,0.775,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02816,14,2026-11-16,2026-12-14,1,,0.656,Belum jatuh tempo,Tidak ada notifikasi
+D-02820,17,2026-07-18,,0,,0.845,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02821,24,2026-11-23,2026-12-24,1,,0.73,Belum jatuh tempo,Tidak ada notifikasi
+D-02823,24,2026-11-23,2026-12-24,1,,0.776,Belum jatuh tempo,Tidak ada notifikasi
+D-02824,17,2026-10-22,2026-11-17,0,10.0,0.769,Terlewat · pengingat berjalan,Pengingat 3 pada 08 Dec
+D-02825,26,2026-10-28,2026-11-26,0,1.0,0.747,Masa toleransi,Pengingat 1 pada 29 Nov
+D-02826,28,2026-10-28,2026-11-28,0,0.0,0.832,Belum jatuh tempo,Tidak ada notifikasi
+D-02828,26,2026-11-26,2026-12-26,1,,0.874,Belum jatuh tempo,Tidak ada notifikasi
+D-02831,15,2026-07-14,,0,,0.7,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02832,25,2026-11-27,2026-12-25,1,,0.776,Belum jatuh tempo,Tidak ada notifikasi
+D-02835,26,2026-11-26,2026-12-26,1,,0.772,Belum jatuh tempo,Tidak ada notifikasi
+D-02839,9,2026-11-11,2026-12-09,1,,0.828,Belum jatuh tempo,Tidak ada notifikasi
+D-02840,16,2026-11-17,2026-12-16,1,,0.698,Belum jatuh tempo,Tidak ada notifikasi
+D-02841,5,2026-11-07,2026-12-05,1,,0.658,Belum jatuh tempo,Tidak ada notifikasi
+D-02842,22,2026-11-22,2026-12-22,1,,0.754,Belum jatuh tempo,Tidak ada notifikasi
+D-02844,22,2026-11-23,2026-12-22,1,,0.766,Belum jatuh tempo,Tidak ada notifikasi
+D-02846,10,2026-11-11,2026-12-10,1,,0.759,Belum jatuh tempo,Tidak ada notifikasi
+D-02849,12,2026-11-13,2026-12-12,1,,0.937,Belum jatuh tempo,Tidak ada notifikasi
+D-02850,28,2026-05-28,,0,,0.717,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02851,27,2026-08-27,,0,,0.933,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02852,22,2026-11-23,2026-12-22,1,,0.696,Belum jatuh tempo,Tidak ada notifikasi
+D-02854,18,2026-11-18,2026-12-18,1,,0.796,Belum jatuh tempo,Tidak ada notifikasi
+D-02855,12,2026-11-12,2026-12-12,1,,0.945,Belum jatuh tempo,Tidak ada notifikasi
+D-02857,14,2026-08-16,,0,,0.816,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02861,4,2026-11-04,2026-12-04,1,,0.722,Belum jatuh tempo,Tidak ada notifikasi
+D-02862,14,2026-09-04,,0,,0.81,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02868,14,2026-11-15,2026-12-14,1,,0.662,Belum jatuh tempo,Tidak ada notifikasi
+D-02872,26,2026-11-27,2026-12-26,1,,0.654,Belum jatuh tempo,Tidak ada notifikasi
+D-02880,22,2026-08-24,,0,,0.739,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02892,4,2026-09-03,,0,,0.719,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02894,13,2026-11-12,2026-12-13,1,,0.837,Belum jatuh tempo,Tidak ada notifikasi
+D-02895,17,2026-11-19,2026-12-17,1,,0.794,Belum jatuh tempo,Tidak ada notifikasi
+D-02897,25,2026-11-25,2026-12-25,1,,0.719,Belum jatuh tempo,Tidak ada notifikasi
+D-02899,9,2026-11-11,2026-12-09,1,,0.632,Belum jatuh tempo,Tidak ada notifikasi
+D-02901,5,2026-11-05,2026-12-05,1,,0.685,Belum jatuh tempo,Tidak ada notifikasi
+D-02903,4,2026-11-04,2026-12-04,1,,0.812,Belum jatuh tempo,Tidak ada notifikasi
+D-02905,14,2026-11-13,2026-12-14,1,,0.742,Belum jatuh tempo,Tidak ada notifikasi
+D-02906,15,2026-11-15,2026-12-15,1,,0.77,Belum jatuh tempo,Tidak ada notifikasi
+D-02909,13,2026-11-12,2026-12-13,1,,0.823,Belum jatuh tempo,Tidak ada notifikasi
+D-02910,9,2026-11-09,2026-12-09,1,,0.719,Belum jatuh tempo,Tidak ada notifikasi
+D-02912,19,2026-06-18,,0,,0.697,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02914,28,2026-08-28,,0,,0.742,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02923,18,2026-11-19,2026-12-18,1,,0.694,Belum jatuh tempo,Tidak ada notifikasi
+D-02927,14,2026-06-16,,0,,0.947,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02932,26,2026-11-26,2026-12-26,1,,0.787,Belum jatuh tempo,Tidak ada notifikasi
+D-02933,8,2026-09-07,,0,,0.666,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02934,9,2026-11-11,2026-12-09,1,,0.741,Belum jatuh tempo,Tidak ada notifikasi
+D-02935,15,2026-11-14,2026-12-15,1,,0.616,Belum jatuh tempo,Tidak ada notifikasi
+D-02937,3,2026-08-20,,0,,0.743,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02940,10,2026-11-10,2026-12-10,1,,0.78,Belum jatuh tempo,Tidak ada notifikasi
+D-02941,4,2026-11-03,2026-12-04,1,,0.752,Belum jatuh tempo,Tidak ada notifikasi
+D-02942,11,2026-11-11,2026-12-11,1,,0.747,Belum jatuh tempo,Tidak ada notifikasi
+D-02943,24,2026-11-24,2026-12-24,1,,0.754,Belum jatuh tempo,Tidak ada notifikasi
+D-02945,24,2026-11-24,2026-12-24,1,,0.748,Belum jatuh tempo,Tidak ada notifikasi
+D-02948,1,2026-09-06,,0,,0.772,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02951,27,2026-10-28,2026-11-27,0,0.0,0.745,Masa toleransi,Pengingat 1 pada 30 Nov
+D-02953,20,2026-11-22,2026-12-20,1,,0.671,Belum jatuh tempo,Tidak ada notifikasi
+D-02964,15,2026-11-26,2026-12-15,1,,0.714,Belum jatuh tempo,Tidak ada notifikasi
+D-02968,16,2026-11-17,2026-12-16,1,,0.588,Di luar otomasi,"Keteraturan < 0,6"
+D-02972,16,2026-08-18,,0,,0.634,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02977,25,2026-11-25,2026-12-25,1,,0.736,Belum jatuh tempo,Tidak ada notifikasi
+D-02978,15,2026-11-16,2026-12-15,1,,0.844,Belum jatuh tempo,Tidak ada notifikasi
+D-02979,16,2026-11-18,2026-12-16,1,,0.753,Belum jatuh tempo,Tidak ada notifikasi
+D-02980,20,2026-11-21,2026-12-20,1,,0.69,Belum jatuh tempo,Tidak ada notifikasi
+D-02982,12,2026-07-13,,0,,0.64,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02984,27,2026-10-28,2026-11-27,0,0.0,0.523,Di luar otomasi,"Keteraturan < 0,6"
+D-02987,14,2026-08-16,,0,,0.64,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02988,17,2026-11-16,2026-12-17,1,,0.737,Belum jatuh tempo,Tidak ada notifikasi
+D-02992,12,2026-09-23,,0,,0.761,Jeda / nonaktif otomasi,Tidak ada (seri pengingat selesai)
+D-02994,19,2026-11-18,2026-12-19,1,,0.957,Belum jatuh tempo,Tidak ada notifikasi
+D-02997,15,2026-10-16,2026-11-15,0,12.0,0.689,Terlewat · pengingat berjalan,Pengingat 3 pada 06 Dec
+D-02999,13,2026-11-14,2026-12-13,1,,0.765,Belum jatuh tempo,Tidak ada notifikasi
+D-03000,28,2026-10-28,2026-11-28,0,0.0,0.78,Belum jatuh tempo,Tidak ada notifikasi

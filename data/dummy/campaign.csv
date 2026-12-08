@@ -1,0 +1,22 @@
+campaign_id,nama_campaign,jenis_dana,tema,wilayah,tgl_mulai,tgl_selesai,target_dana,status
+C001,Zakat Fitrah Ramadan 1446H,Zakat Fitrah,Ramadan,Nasional,2025-03-01,2025-03-28,300000000,selesai
+C002,Infak Ramadan Berbagi,Infak,Ramadan,Nasional,2025-03-01,2025-03-30,250000000,selesai
+C003,Kurban 1446H Desa Binaan,Kurban,Kurban desa binaan,Jawa Tengah,2025-05-10,2025-06-05,500000000,selesai
+C004,Bantu Banjir Jabodetabek,Donasi Bencana,Banjir,Jabodetabek,2025-03-05,2025-03-19,200000000,selesai
+C005,Wakaf Sumur Desa NTT,Wakaf,Air bersih,NTT,2025-08-01,2025-08-31,400000000,selesai
+C006,Zakat Maal Akhir Tahun 2025,Zakat Maal,Zakat tahunan,Nasional,2025-12-01,2025-12-20,800000000,selesai
+C007,Bantu Korban Erupsi,Donasi Bencana,Erupsi,Nusa Tenggara Timur,2025-10-05,2025-10-19,200000000,selesai
+C008,Infak Subuh Januari,Infak,Infak subuh,Nasional,2025-01-10,2025-01-24,150000000,selesai
+C009,Wakaf Al-Quran Pelosok,Wakaf,Pendidikan,Nasional,2025-06-15,2025-06-30,300000000,selesai
+C010,Zakat Maal Ramadan 2025,Zakat Maal,Zakat tahunan,Nasional,2025-03-01,2025-03-20,700000000,selesai
+C011,Infak Subuh Januari 2026,Infak,Infak subuh,Nasional,2026-01-10,2026-01-24,150000000,selesai
+C012,Bantu Banjir Sumatera,Donasi Bencana,Banjir,Sumatera,2026-01-20,2026-02-03,300000000,selesai
+C013,Zakat Maal Ramadan 1447H,Zakat Maal,Zakat tahunan,Nasional,2026-02-10,2026-03-10,800000000,selesai
+C014,Zakat Fitrah 1447H,Zakat Fitrah,Ramadan,Nasional,2026-02-18,2026-03-17,300000000,selesai
+C015,Infak Ramadan 2026,Infak,Ramadan,Nasional,2026-02-18,2026-03-17,250000000,selesai
+C016,Kurban 1447H,Kurban,Kurban desa binaan,Jawa Barat,2026-04-20,2026-05-24,550000000,selesai
+C017,Wakaf Sumur Jawa Tengah,Wakaf,Air bersih,Jawa Tengah,2026-07-01,2026-07-31,400000000,selesai
+C018,Beasiswa Yatim Pendidikan,Infak,Pendidikan,Nasional,2026-08-15,2026-08-31,250000000,selesai
+C019,Bantu Korban Longsor,Donasi Bencana,Longsor,Jawa Barat,2026-10-05,2026-10-19,200000000,selesai
+C020,Zakat Maal Akhir Tahun 2026,Zakat Maal,Zakat tahunan,Nasional,2026-12-01,2026-12-20,900000000,direncanakan
+C021,Wakaf Sumur Desa Gresik,Wakaf,Air bersih,Jawa Timur,2026-12-01,2026-12-14,500000000,direncanakan

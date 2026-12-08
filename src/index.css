@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+@theme {
+  --font-sans: "Inter Variable", "Inter", system-ui, sans-serif;
+  --color-brand-50: #fff4ea;
+  --color-brand-100: #ffe6d0;
+  --color-brand-200: #ffcda3;
+  --color-brand-300: #ffa766;
+  --color-brand-400: #fe8a1f;
+  --color-brand-500: #f25a05;
+  --color-brand-600: #c94400;
+  --color-brand-700: #a33600;
+  --color-navy: #1e3a5f;
+  --color-canvas: #f6f7f9;
+  --color-line: #eceef2;
+  --color-ink: #0f172a;
+}
+
+html, body, #root { height: 100%; }
+body { background: var(--color-canvas); color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+.num { font-variant-numeric: tabular-nums; }
