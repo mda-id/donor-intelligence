@@ -19,8 +19,8 @@ export default function Donatur() {
     <>
       <PageHeader crumb="Donatur" title="Donatur 360" subtitle="Cari donatur untuk melihat profil, siklus, dan skor probabilitas." />
       <input value={q} onChange={e => setQ(e.target.value)} placeholder="Cari nama atau ID…" className="mb-4 w-full max-w-sm rounded-xl border border-line bg-white px-4 py-2.5 text-sm" />
-      <Card pad={false}><table className="w-full text-[13px]"><thead><tr><Th>ID</Th><Th>Nama</Th><Th>Kota</Th><Th>Segmen</Th><Th>Total donasi</Th></tr></thead>
-        <tbody>{list.map(x => <tr key={x.id} className="cursor-pointer hover:bg-slate-50" onClick={() => nav(`/donatur/${x.id}`)}><Td>{x.id}</Td><Td className="font-semibold">{x.nama}</Td><Td>{x.kota}</Td><Td><Chip tone="orange">{x.seg}</Chip></Td><Td className="num">{rupiah(x.total)}</Td></tr>)}</tbody></table></Card>
+      <Card pad={false}><div className="overflow-x-auto"><table className="w-full text-[13px]"><thead><tr><Th>ID</Th><Th>Nama</Th><Th>Kota</Th><Th>Segmen</Th><Th>Total donasi</Th></tr></thead>
+        <tbody>{list.map(x => <tr key={x.id} className="cursor-pointer hover:bg-slate-50" onClick={() => nav(`/donatur/${x.id}`)}><Td>{x.id}</Td><Td className="font-semibold">{x.nama}</Td><Td>{x.kota}</Td><Td><Chip tone="orange">{x.seg}</Chip></Td><Td className="num">{rupiah(x.total)}</Td></tr>)}</tbody></table></div></Card>
     </>
   );
   const c = cycles.get(d.id);
@@ -51,8 +51,8 @@ export default function Donatur() {
         </Card>
         <Card title="Donasi 12 bulan terakhir"><BarChart data={hist} height={160} fmt={n => (n ? String(n) : '')} /></Card>
       </div>
-      <Card pad={false} title="Riwayat terbaru" className="mt-4"><table className="w-full text-[13px]"><thead><tr><Th>Tanggal</Th><Th>Jenis dana</Th><Th>Nominal</Th></tr></thead>
-        <tbody>{d.recent.map(([t, f, n], i) => <tr key={i}><Td>{idDate(t)}</Td><Td>{f}</Td><Td className="num">{rupiah(n)}</Td></tr>)}</tbody></table></Card>
+      <Card pad={false} title="Riwayat terbaru" className="mt-4"><div className="overflow-x-auto"><table className="w-full text-[13px]"><thead><tr><Th>Tanggal</Th><Th>Jenis dana</Th><Th>Nominal</Th></tr></thead>
+        <tbody>{d.recent.map(([t, f, n], i) => <tr key={i}><Td>{idDate(t)}</Td><Td>{f}</Td><Td className="num">{rupiah(n)}</Td></tr>)}</tbody></table></div></Card>
     </>
   );
 }
