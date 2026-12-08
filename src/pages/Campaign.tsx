@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useData } from '../data/DataProvider';
-import { Button, Card, Chip, Kpi, Note, PageHeader, ScoreBar, Tabs, Td, Th } from '../components/ui';
+import { Button, Card, Chip, Kpi, Note, PageHeader, Pager, ScoreBar, Tabs, Td, Th, usePaged } from '../components/ui';
 import { BarChart, Funnel } from '../components/charts';
 import { setPause } from '../lib/automation';
 import { generateAudience } from '../lib/audience';
@@ -20,6 +20,7 @@ export default function Campaign() {
   const provinces = useMemo(() => [...new Set(bundle.donors.map(d => d.provinsi))].sort(), [bundle]);
   const aud = useMemo(() => generateAudience(bundle.donors, cycles, { fund, threshold, wilayah, excludeInCycle, excludeRecentDonationDays: recent, messageGapDays: gap }, bundle.meta.asOf),
     [bundle, cycles, fund, threshold, wilayah, excludeInCycle, recent, gap]);
+  const [pg, setPage] = usePaged(aud.rows, `${fund}|${threshold}|${wilayah}|${excludeInCycle}|${recent}|${gap}`);
   const sel = 'rounded-lg border border-line bg-white px-3 py-2 text-sm';
   return (
     <>
@@ -50,7 +51,7 @@ export default function Campaign() {
               <Button variant="ghost" className="w-full" onClick={() => setAutomation(setPause(automation, 'campaignPaused', !automation.campaignPaused, 'Campaign dijeda'))}>{automation.campaignPaused ? 'Lanjutkan pengiriman campaign' : 'Jeda semua pengiriman campaign'}</Button>
             </div>
           </Card>
-          <div className="space-y-4 lg:col-span-2">
+          <div className="min-w-0 space-y-4 lg:col-span-2">
             <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
               <Kpi label="Audiens final" value={num(aud.rows.length)} />
               <Kpi label="Perkiraan donatur" value={num(aud.estDonatur)} note="Σ probabilitas 14 hari" tone="good" />
@@ -62,12 +63,12 @@ export default function Campaign() {
               <Card title="Sebaran skor akhir" subtitle="Per rentang 10 poin"><BarChart data={aud.histogram.map((v, i) => ({ label: String(i * 10), value: v }))} /></Card>
             </div>
             <Note>Skor akhir = skor persentil donatur untuk jenis dana × kecocokan campaign (0,5–1,0). Probabilitas berasal dari model contoh, bukan data nyata.</Note>
-            <Card pad={false} title="Audiens teratas (50)"><div className="overflow-x-auto"><table className="w-full text-[13px]">
+            <Card pad={false} title="Daftar audiens" subtitle="Diurutkan dari skor akhir tertinggi"><div className="overflow-x-auto"><table className="w-full text-[13px]">
               <thead><tr><Th>Donatur</Th><Th>Skor akhir</Th><Th>Prob.</Th><Th>Kanal</Th><Th>Saran nominal</Th><Th>Alasan</Th></tr></thead>
-              <tbody>{aud.rows.slice(0, 50).map(r => (
+              <tbody>{pg.items.map(r => (
                 <tr key={r.donor.id} className="hover:bg-slate-50"><Td><Link className="font-semibold text-brand-600" to={`/donatur/${r.donor.id}`}>{r.donor.nama}</Link></Td>
                   <Td><ScoreBar value={r.final} /></Td><Td className="num">{pct(r.prob, 0)}</Td><Td>{r.channel}</Td><Td className="num">{rupiah(r.saran)}</Td><Td className="text-slate-600">{r.alasan}</Td></tr>))}</tbody>
-            </table></div></Card>
+            </table></div><Pager paged={pg} onPage={setPage} /></Card>
           </div>
         </div>
       )}

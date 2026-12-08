@@ -1,4 +1,5 @@
-import type { ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
+import { paginate, type Paged } from '../lib/paging';
 
 export type Tone = 'green' | 'orange' | 'blue' | 'amber' | 'red' | 'slate';
 const TONES: Record<Tone, string> = {
@@ -73,3 +74,26 @@ export const Switch = ({ on, onChange }: { on: boolean; onChange: (v: boolean) =
     <span className={`absolute top-0.5 h-4 w-4 rounded-full bg-white transition-all ${on ? 'left-[18px]' : 'left-0.5'}`} />
   </button>
 );
+
+
+/** Status halaman; kembali ke halaman 1 saat `resetKey` berubah (mis. filter atau pencarian). */
+export function usePaged<T>(all: T[], resetKey: unknown, size = 50): [Paged<T>, (p: number) => void] {
+  const [page, setPage] = useState(1);
+  useEffect(() => setPage(1), [resetKey]);
+  return [paginate(all, page, size), setPage];
+}
+
+export const Pager = ({ paged, onPage }: { paged: Paged<unknown>; onPage: (p: number) => void }) => {
+  if (paged.total === 0) return null;
+  const btn = 'rounded-lg border border-line bg-white px-3 py-1.5 text-[13px] font-semibold hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40';
+  return (
+    <nav aria-label="Halaman" className="flex flex-wrap items-center justify-between gap-2 border-t border-line px-4 py-3 text-[13px] text-slate-600">
+      <span className="num">Menampilkan {paged.from.toLocaleString('id-ID')}–{paged.to.toLocaleString('id-ID')} dari {paged.total.toLocaleString('id-ID')}</span>
+      <div className="flex items-center gap-2">
+        <button className={btn} disabled={paged.page <= 1} onClick={() => onPage(paged.page - 1)}>‹ Sebelumnya</button>
+        <span className="num px-1">Hal. {paged.page} / {paged.pages}</span>
+        <button className={btn} disabled={paged.page >= paged.pages} onClick={() => onPage(paged.page + 1)}>Berikutnya ›</button>
+      </div>
+    </nav>
+  );
+};
