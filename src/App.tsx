@@ -1,6 +1,7 @@
 import { Route, Routes } from 'react-router-dom';
 import Layout from './components/Layout';
 import Ringkasan from './pages/Ringkasan';
+import Reminder from './pages/Reminder';
 import Siklus from './pages/Siklus';
 import Campaign from './pages/Campaign';
 import Donatur from './pages/Donatur';
@@ -15,6 +16,7 @@ export default function App() {
     <Routes>
       <Route element={<Layout />}>
         <Route index element={<Ringkasan />} />
+        <Route path="reminder" element={<Reminder />} />
         <Route path="siklus" element={<Siklus />} />
         <Route path="campaign" element={<Campaign />} />
         <Route path="donatur" element={<Donatur />} />

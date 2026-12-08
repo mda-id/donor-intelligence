@@ -1,16 +1,17 @@
 import { NavLink, Outlet } from 'react-router-dom';
-import { BarChart3, Megaphone, RefreshCcw, Users, Brain, Settings, LayoutDashboard, PieChart, Database, ShieldCheck, PauseCircle } from 'lucide-react';
+import { BarChart3, Megaphone, RefreshCcw, Users, Brain, Settings, LayoutDashboard, PieChart, Database, ShieldCheck, PauseCircle, BellRing } from 'lucide-react';
 import { useData } from '../data/DataProvider';
 import { idDate } from '../lib/format';
 
 const NAV = [
   { to: '/', label: 'Ringkasan', icon: LayoutDashboard },
+  { to: '/reminder', label: 'Reminder Zakat', icon: BellRing },
   { to: '/siklus', label: 'Zakat & Infak', icon: RefreshCcw },
   { to: '/campaign', label: 'Campaign', icon: Megaphone },
   { to: '/donatur', label: 'Donatur 360', icon: Users },
   { to: '/segmen', label: 'Segmen', icon: PieChart },
   { to: '/sumber-data', label: 'Sumber Data', icon: Database },
-  { to: '/kepatuhan', label: 'Kepatuhan', icon: ShieldCheck, PauseCircle },
+  { to: '/kepatuhan', label: 'Kepatuhan', icon: ShieldCheck, PauseCircle, BellRing },
   { to: '/model', label: 'Model', icon: Brain },
   { to: '/pengaturan', label: 'Pengaturan', icon: Settings },
 ];
