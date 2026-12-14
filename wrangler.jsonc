@@ -5,6 +5,8 @@
   "compatibility_date": "2025-09-01",
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
+  // Bangun aset sebelum deploy, apa pun isi "Build command" di dashboard (folder dist tidak ada di git).
+  "build": { "command": "npm ci --no-audit --no-fund && npm run build" },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
